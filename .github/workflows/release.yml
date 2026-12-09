@@ -36,12 +36,12 @@ jobs:
           python -m pip install "cyclonedx-bom>=4"
           mkdir sbom
           tools/sbom.sh sbom/sbom.cdx.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: sbom
           path: sbom/
