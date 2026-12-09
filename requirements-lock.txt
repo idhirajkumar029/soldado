@@ -22,7 +22,7 @@ pyvis==0.3.2
 PyYAML==6.0.4
 stack-data==0.6.3
 traitlets==5.16.1
-wcwidth==0.9.5
+wcwidth==0.9.6
 
 # Dev closure of: pytest, ruff
 iniconfig==2.3.1
