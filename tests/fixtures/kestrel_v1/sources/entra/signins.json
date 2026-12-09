@@ -1,0 +1,316 @@
+{
+  "value": [
+    {
+      "createdDateTime": "2026-12-07T09:50:00Z",
+      "userPrincipalName": "sara.j@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-07T10:10:00Z",
+      "userPrincipalName": "raj.s@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-07T10:30:00Z",
+      "userPrincipalName": "omar.f@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-07T10:50:00Z",
+      "userPrincipalName": "priya.d@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-07T11:10:00Z",
+      "userPrincipalName": "li.w@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-07T11:30:00Z",
+      "userPrincipalName": "ken.o@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-07T11:50:00Z",
+      "userPrincipalName": "nina.p@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T12:10:00Z",
+      "userPrincipalName": "sara.j@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T12:30:00Z",
+      "userPrincipalName": "raj.s@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T12:50:00Z",
+      "userPrincipalName": "omar.f@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T13:10:00Z",
+      "userPrincipalName": "priya.d@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T13:30:00Z",
+      "userPrincipalName": "li.w@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T13:50:00Z",
+      "userPrincipalName": "ken.o@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T14:10:00Z",
+      "userPrincipalName": "nina.p@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T14:30:00Z",
+      "userPrincipalName": "sara.j@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T14:50:00Z",
+      "userPrincipalName": "raj.s@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T15:10:00Z",
+      "userPrincipalName": "omar.f@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T15:30:00Z",
+      "userPrincipalName": "priya.d@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T15:50:00Z",
+      "userPrincipalName": "li.w@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T16:10:00Z",
+      "userPrincipalName": "ken.o@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T16:30:00Z",
+      "userPrincipalName": "nina.p@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-08T09:10:00Z",
+      "userPrincipalName": "vikram.r@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "notApplied",
+      "mfaDetail": {
+        "authMethod": "none"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T12:20:00Z",
+      "userPrincipalName": "tom.b@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-09T15:40:00Z",
+      "userPrincipalName": "ken.o@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-10T10:00:00Z",
+      "userPrincipalName": "meera.n@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    },
+    {
+      "createdDateTime": "2026-12-10T11:00:00Z",
+      "userPrincipalName": "asha.k@kestrel-fin.example",
+      "appDisplayName": "Finance Copilot",
+      "conditionalAccessStatus": "success",
+      "mfaDetail": {
+        "authMethod": "authenticatorApp"
+      },
+      "riskLevelDuringSignIn": "none",
+      "ipAddress": "10.20.1.15",
+      "location": "Bengaluru, IN"
+    }
+  ]
+}

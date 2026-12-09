@@ -1,0 +1,140 @@
+{
+  "value": [
+    {
+      "id": "a170b338-3926-4059-b28c-105d1fb17c23",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "displayName": "Finance Copilot",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "8e81973e-0bec-47b0-b898-d190f9ebdacc",
+      "appId": "b3bdfaa5-a600-4000-8000-273ecb3c1b90",
+      "displayName": "MeetMinutes AI Notetaker",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "appId": "ff9e415c-9d36-4000-8000-9795cbdebc87",
+      "displayName": "Eng Code Agent",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appId": "959feba5-8dad-4000-8000-5f6420e9d1d7",
+      "displayName": "HR Helpdesk Bot",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "ec66a787-95e7-41d1-b731-af10506bf2ef",
+      "appId": "7e10496c-4a01-4000-8000-58ab1739020c",
+      "displayName": "Sales Assistant",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "4cdd2055-930d-4eaf-94f4-733f3e7d1bfb",
+      "appId": "184b62c5-2a4e-4000-8000-731b3a2db61b",
+      "displayName": "ITSM Triage Agent",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "830e07bc-1e39-4f10-92bd-4acefaecbd38",
+      "appId": "57ee05cd-e009-42c7-bebf-f20686734721",
+      "displayName": "inv-automation",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "13deef86-ab10-41d0-b646-e1f40a097c97",
+      "appId": "5790f82e-c1d3-4cff-aa3a-f4d46b0a18e8",
+      "displayName": "fin-forecaster",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "7f26144b-9828-4fcd-99a5-4a7bb1fee08f",
+      "appId": "ca02135e-92b1-43f2-8ede-0d7ac3baea9e",
+      "displayName": "sales-proto-alpha",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "10a3d6b2-aa05-411a-b271-5945795e8229",
+      "appId": "119a72d1-74c9-4f6a-8c01-1cdd9474031b",
+      "displayName": "sales-proto-beta",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "b774eb52-48db-40af-b215-8370d269a9a5",
+      "appId": "4f426dcb-b394-4b36-bb2d-420f0f88080b",
+      "displayName": "sales-proto-gamma",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "7e62aa0a-1df9-4d78-9c65-39382b0537e6",
+      "appId": "58d5563d-ab2c-431e-a315-128862c33a4f",
+      "displayName": "hr-policy-bot",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "7f1b103c-df15-42b0-aab4-77d26415479c",
+      "appId": "49952399-c4aa-4ac1-b7dc-76fb0f17a300",
+      "displayName": "kf-azure-summariser",
+      "servicePrincipalType": "ManagedIdentity",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": null
+    },
+    {
+      "id": "8cdb305f-dd2e-4609-ae36-aab0d1bc52d9",
+      "appId": "66d22876-72fd-4202-aa96-fb1a14a0f9e7",
+      "displayName": "doc-classifier",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "153e7c2a-26a2-40bd-bb12-87fff52ddf5d",
+      "appId": "fc891b4a-6a50-4f4d-b4d6-6a3a47469a4d",
+      "displayName": "legal-brief",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "kestrel-tenant-id"
+    },
+    {
+      "id": "46e40990-30f9-4058-bf9d-52f90e8bec94",
+      "appId": "00000003-0000-0000-c000-000000000000",
+      "displayName": "Microsoft Graph",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a"
+    },
+    {
+      "id": "81f98b52-1905-4591-85b2-e75a0acd8be1",
+      "appId": "7d312290-28c8-473c-a0ed-8e53749b6d6d",
+      "displayName": "Microsoft Cognitive Services",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true,
+      "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a"
+    }
+  ]
+}

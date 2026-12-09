@@ -1,0 +1,3 @@
+{"contract_version": "0.1", "event_id": "bad-1", "ts": "2026-12-02T11:00:00Z", "session": "sess-x", "type": "signin", "source_system": "demo"}
+{"contract_version": "0.1", "event_id": "bad-2", "ts": "yesterday at noon", "session": "sess-x", "type": "signin", "actor": "someone", "source_system": "demo"}
+{"contract_version": "0.1", "event_id": "bad-3", "ts": 

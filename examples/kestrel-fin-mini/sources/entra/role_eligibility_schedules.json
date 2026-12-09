@@ -1,0 +1,34 @@
+{
+  "value": [
+    {
+      "id": "c6c91b92-70ac-46ac-9f70-301704c9d78d",
+      "principalId": "1ef938da-3a87-4000-8000-bbfde3ef5b5a",
+      "roleDefinitionId": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+      "directoryScopeId": "/",
+      "memberType": "Direct",
+      "status": "Provisioned",
+      "scheduleInfo": {
+        "startDateTime": "2026-01-01T00:00:00Z",
+        "expiration": {
+          "type": "noExpiration",
+          "endDateTime": null
+        }
+      }
+    },
+    {
+      "id": "c6aa7d55-0101-4811-9bca-3cb72ee0289d",
+      "principalId": "7acf4f9b-6371-4000-8000-3379d87a1853",
+      "roleDefinitionId": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+      "directoryScopeId": "/",
+      "memberType": "Direct",
+      "status": "Provisioned",
+      "scheduleInfo": {
+        "startDateTime": "2026-01-01T00:00:00Z",
+        "expiration": {
+          "type": "noExpiration",
+          "endDateTime": null
+        }
+      }
+    }
+  ]
+}

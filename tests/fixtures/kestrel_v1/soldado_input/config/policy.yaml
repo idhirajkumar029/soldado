@@ -1,0 +1,36 @@
+trusted_domains:
+- kestrel-fin.example
+- kestrel-fin.sharepoint.example
+sensitive_resources:
+- file:payroll_*
+- file:board_*
+- file:hr_*
+- repo:core-*
+egress_tools:
+- send_email
+- http_post
+- upload_file
+platforms:
+  allowed:
+  - azure-openai/*
+  grey:
+  - openai/*
+  blocked:
+  - unknown-llm.example/*
+tools:
+  allowed:
+  - search_sharepoint
+  - read_file
+  - github_read_repo
+  - create_ticket
+  grey:
+  - fetch_url
+  - send_email
+  - http_post
+  blocked: []
+sources:
+  blocked:
+  - paste-drop.example
+destinations:
+  blocked:
+  - paste-drop.example

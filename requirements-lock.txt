@@ -1,0 +1,32 @@
+# Exact versions installed in .venv (Python 3.14.2), generated 2026-12-06.
+# Runtime closure of: networkx, pyyaml, pyvis, click
+asttokens==3.0.2
+click==8.5.1
+executing==2.3.0
+ipython==9.19.1
+ipython_pygments_lexers==1.1.1
+jedi==0.20.1
+Jinja2==3.1.6
+jsonpickle==4.1.4
+MarkupSafe==3.0.4
+matplotlib-inline==0.2.2
+networkx==3.7
+parso==0.8.7
+pexpect==4.9.0
+prompt_toolkit==3.0.53
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.4
+Pygments==2.21.0
+pyvis==0.3.2
+PyYAML==6.0.4
+stack-data==0.6.3
+traitlets==5.16.1
+wcwidth==0.9.5
+
+# Dev closure of: pytest, ruff
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pytest==9.2.0
+ruff==0.17.6

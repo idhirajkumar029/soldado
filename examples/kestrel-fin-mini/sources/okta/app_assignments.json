@@ -1,0 +1,43 @@
+[
+  {
+    "appId": "0oa9SPofbciOx9gy1CJd",
+    "users": [
+      {
+        "id": "00u4tnwlavyfErGPmpGX",
+        "scope": "USER",
+        "status": "PROVISIONED",
+        "created": "2024-03-02T09:00:00Z",
+        "credentials": {
+          "userName": "omar.farooq@kestrel-fin.example"
+        }
+      },
+      {
+        "id": "00uafq0fjzLczbttOofL",
+        "scope": "USER",
+        "status": "PROVISIONED",
+        "created": "2024-03-02T09:00:00Z",
+        "credentials": {
+          "userName": "carlos.m@kestrel-fin.example"
+        }
+      },
+      {
+        "id": "00u9H2WjQ5TY4MyWuUFj",
+        "scope": "USER",
+        "status": "PROVISIONED",
+        "created": "2024-03-02T09:00:00Z",
+        "credentials": {
+          "userName": "priya.d@kestrel-fin.example"
+        }
+      },
+      {
+        "id": "00usUNPjc01T5GOBUSZG",
+        "scope": "USER",
+        "status": "ACTIVE",
+        "created": "2024-03-02T09:00:00Z",
+        "credentials": {
+          "userName": "hugo.b@kestrel-fin.example"
+        }
+      }
+    ]
+  }
+]

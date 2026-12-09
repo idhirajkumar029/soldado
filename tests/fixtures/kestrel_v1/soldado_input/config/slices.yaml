@@ -1,0 +1,11 @@
+# Output settings for the demo.
+
+# `soldado prune <out>` removes files in <out>/internal/ older than this many days.
+# Leave it commented out to keep everything.
+# retention_days: 30
+
+# Content text (prompts, responses, retrieved text) is never stored: Soldado keeps its hash,
+# length and pii/secret flags. `preview: true` also keeps a short masked preview of each text
+# (emails, numbers, secrets and URLs replaced) in out/internal/, for analysts.
+content:
+  preview: false

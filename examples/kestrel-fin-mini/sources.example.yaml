@@ -1,0 +1,11 @@
+# Kestrel Fin mini pack: the six open sources and an AI interaction log.
+# Paths are relative to this file. Start from it with
+#   soldado init <folder> --from examples/kestrel-fin-mini/sources.example.yaml --non-interactive
+sources:
+  entra: sources/entra
+  okta: sources/okta
+  openai: sources/openai
+  anthropic: sources/anthropic
+  github: sources/github
+  m365_copilot: sources/m365_copilot
+interactions: interactions.jsonl

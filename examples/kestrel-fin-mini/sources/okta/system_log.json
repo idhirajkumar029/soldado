@@ -1,0 +1,20 @@
+[
+  {
+    "uuid": "4387ee7b-7d42-446f-be9b-768fae4001e3",
+    "published": "2026-12-08T08:00:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "actor": {
+      "id": "00u4tnwlavyfErGPmpGX",
+      "type": "User",
+      "alternateId": "omar.farooq@kestrel-fin.example",
+      "displayName": "Omar Farooq"
+    },
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "target": []
+  }
+]

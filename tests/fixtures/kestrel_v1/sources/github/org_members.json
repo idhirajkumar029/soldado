@@ -1,0 +1,20 @@
+{
+  "value": [
+    {
+      "login": "meera-kestrel",
+      "email": "meera.n@kestrel-fin.example"
+    },
+    {
+      "login": "ken-kestrel",
+      "email": "ken.o@kestrel-fin.example"
+    },
+    {
+      "login": "li-kestrel",
+      "email": "li.w@kestrel-fin.example"
+    },
+    {
+      "login": "dan-kestrel",
+      "email": "dan.h@kestrel-fin.example"
+    }
+  ]
+}

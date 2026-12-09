@@ -1,0 +1,19 @@
+# Trust, sensitivity and allowed / grey / blocked lists. Globs (*) are supported.
+trusted_domains: [corp.example, sharepoint.corp.example]
+sensitive_resources: ["file:payroll_*", "db:hr_*"]
+# Only these tools create `sent_to` edges (data leaving through the tool).
+egress_tools: [send_email, http_post, upload_file]
+platforms:
+  allowed: ["internal/*", "azure-openai/*"]
+  grey: ["openai/*"]
+  blocked: ["unknown-llm.example/*"]
+tools:
+  allowed: [search_sharepoint, read_file]
+  grey: [fetch_url, send_email]
+  blocked: []
+sources:
+  blocked: ["paste.example"]
+destinations:
+  # pastebin.com is a real public paste site: the one real domain in this demo config, kept
+  # as an example of a destination to block. Every other domain here is a .example name.
+  blocked: ["pastebin.com", "paste.example"]

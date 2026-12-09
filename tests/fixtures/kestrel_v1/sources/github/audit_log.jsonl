@@ -1,0 +1,4 @@
+{"@timestamp": "2026-12-09T11:05:00Z", "action": "copilot.cfb_seat_assignment_created", "actor": "meera-kestrel", "user": "ken-kestrel", "org": "kestrel-fin"}
+{"@timestamp": "2026-12-09T13:40:00Z", "action": "git.clone", "actor": "eng-code-agent[bot]", "repo": "kestrel-fin/core-ledger", "programmatic_access_type": "GitHub App server-to-server token"}
+{"@timestamp": "2026-12-10T08:15:00Z", "action": "personal_access_token.request_created", "actor": "dan-kestrel", "permissions": {"contents": "write"}}
+{"@timestamp": "2026-12-10T09:00:00Z", "action": "repo.access", "actor": "li-kestrel", "repo": "kestrel-fin/website", "visibility": "public"}

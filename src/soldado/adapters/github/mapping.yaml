@@ -1,0 +1,71 @@
+# GitHub (REST and GraphQL exports for one organisation) -> contract v0.2.
+# Fields and documentation links: docs/source-schemas.md, section "GitHub".
+platform: github
+files:
+  org_members.json:
+    records: "."
+    emit:
+      - type: entity_snapshot
+        id: [login]
+        ts: null
+        set: {entity_type: account, attrs.org_member: true}
+        map:
+          entity_id: login
+          attrs.github_id: id
+          attrs.account_type: type
+          attrs.site_admin: site_admin
+
+  member_emails.json:           # Assumption: GraphQL organizationVerifiedDomainEmails
+    records: "."
+    emit:
+      - type: entity_snapshot
+        id: [login]
+        ts: null
+        set: {entity_type: account}
+        map:
+          entity_id: login
+          attrs.verified_emails: verified_domain_emails
+
+  copilot_seats.json:
+    records: seats
+    emit:
+      - type: entity_snapshot
+        id: [assignee.login]
+        ts: created_at
+        set: {entity_type: seat, attrs.product: copilot}
+        map:
+          entity_id: assignee.login
+          attrs.assignee: assignee.login
+          attrs.created_at: created_at
+          attrs.last_activity_at: last_activity_at
+          attrs.pending_cancellation_date: pending_cancellation_date
+          attrs.plan_type: plan_type
+
+  audit_log.json:
+    records: "."
+    emit:
+      - type: grant
+        when: {action: personal_access_token.access_granted}
+        id: ["@timestamp", user]
+        ts: {from: "@timestamp", as: unix_ms}
+        set: {grant_type: delegated, scopes: [], attrs.kind: fine_grained_pat,
+              attrs.state: granted}
+        map:
+          grantee: user
+          attrs.approved_by: actor
+      - type: grant
+        when: {action: personal_access_token.access_revoked}
+        id: ["@timestamp", user]
+        ts: {from: "@timestamp", as: unix_ms}
+        set: {grant_type: delegated, scopes: [], attrs.kind: fine_grained_pat,
+              attrs.state: revoked}
+        map:
+          grantee: user
+          attrs.revoked_by: actor
+      - type: entity_snapshot
+        when: {action: org.remove_member}
+        id: ["@timestamp", user]
+        ts: {from: "@timestamp", as: unix_ms}
+        set: {entity_type: account, attrs.org_member: false}
+        map:
+          entity_id: user

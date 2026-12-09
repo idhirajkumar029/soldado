@@ -1,0 +1,10 @@
+[
+  {
+    "id": "0oa9SPofbciOx9gy1CJd",
+    "name": "salesforce",
+    "label": "Salesforce",
+    "status": "ACTIVE",
+    "signOnMode": "SAML_2_0",
+    "created": "2024-03-01T09:00:00Z"
+  }
+]

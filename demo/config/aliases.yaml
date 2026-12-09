@@ -1,0 +1,14 @@
+# Who is who. Every handle a log might use maps to one canonical identity or agent.
+identities:
+  priya.s@corp.example:
+    aliases: ["priya", "psharma", "Priya Sharma"]
+    kind: human
+    tier: standard
+  raj.m@corp.example:
+    aliases: ["raj", "rmehta", "RMEHTA", "Raj Mehta"]
+    kind: human
+    tier: privileged
+agents:
+  finance-copilot:
+    aliases: ["FinanceCopilot", "Finance Copilot", "app-7f3a"]
+    can_use: [search_sharepoint, fetch_url, read_file, send_email]

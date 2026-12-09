@@ -1,0 +1,36 @@
+{
+  "value": [
+    {
+      "clientId": "c113338a-65e0-4000-8000-fa649fa7ef5e",
+      "app": "Finance Copilot",
+      "resource": "Microsoft Graph",
+      "scope": "Files.Read.All",
+      "consentType": "AllPrincipals",
+      "consentedBy": "tom.b@kestrel-fin.example"
+    },
+    {
+      "clientId": "c113338a-65e0-4000-8000-fa649fa7ef5e",
+      "app": "Finance Copilot",
+      "resource": "Microsoft Graph",
+      "scope": "Mail.Send",
+      "consentType": "AllPrincipals",
+      "consentedBy": "tom.b@kestrel-fin.example"
+    },
+    {
+      "clientId": "c113338a-65e0-4000-8000-fa649fa7ef5e",
+      "app": "Finance Copilot",
+      "resource": "Microsoft Graph",
+      "scope": "Sites.Read.All",
+      "consentType": "AllPrincipals",
+      "consentedBy": "tom.b@kestrel-fin.example"
+    },
+    {
+      "clientId": "92092f04-ebde-4000-8000-88252c5018f2",
+      "app": "Sales Assistant",
+      "resource": "Microsoft Graph",
+      "scope": "Files.Read",
+      "consentType": "AllPrincipals",
+      "consentedBy": "omar.f@kestrel-fin.example"
+    }
+  ]
+}

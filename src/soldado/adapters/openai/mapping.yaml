@@ -1,0 +1,143 @@
+# OpenAI (Administration and Usage API exports) -> contract v0.2.
+# Fields and documentation links: docs/source-schemas.md, section "OpenAI".
+# Keys are kept by id and last four characters only: `redacted_value` never leaves this file.
+platform: openai
+files:
+  org_users.json:
+    records: data
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: added_at, as: unix}
+        set: {entity_type: account}
+        map:
+          entity_id: id
+          attrs.email: {from: email, as: lower}
+          attrs.display_name: name
+          attrs.role: role
+
+  projects.json:
+    records: data
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created_at, as: unix}
+        set: {entity_type: ai_project}
+        map:
+          entity_id: id
+          attrs.display_name: name
+          attrs.status: status
+          attrs.archived_at: {from: archived_at, as: unix}
+
+  project_users.json:           # Assumption: {"<project id>": list}
+    records: "*.data"
+    emit:
+      - type: membership
+        id: ["$key", id]
+        ts: {from: added_at, as: unix}
+        set: {relation: project_member}
+        map:
+          member: id
+          container: $key
+          attrs.role: role
+          attrs.email: {from: email, as: lower}
+
+  service_accounts.json:        # Assumption: {"<project id>": list}
+    records: "*.data"
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created_at, as: unix}
+        set: {entity_type: service_account}
+        map:
+          entity_id: id
+          attrs.display_name: name
+          attrs.role: role
+          attrs.project_id: $key
+
+  api_keys.json:                # Assumption: {"<project id>": list}
+    records: "*.data"
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created_at, as: unix}
+        set: {entity_type: credential, attrs.status: active, attrs.kind: api_key}
+        map:
+          entity_id: id
+          attrs.display_name: name
+          attrs.last4: {from: redacted_value, as: last4}
+          attrs.project_id: $key
+          attrs.created_at: {from: created_at, as: unix}
+          attrs.last_used_at: {from: last_used_at, as: unix}
+          attrs.owner_type: owner.type
+          attrs.owner_user_id: owner.user.id
+          attrs.owner_email: {from: owner.user.email, as: lower}
+          attrs.owner_service_account: owner.service_account.id
+
+  audit_logs.json:
+    records: data
+    emit:
+      - type: ownership
+        when: {type: api_key.created}
+        id: [id]
+        ts: {from: effective_at, as: unix}
+        set: {relation: creator, attrs.subject_type: credential}
+        map:
+          subject: api_key.created.id
+          owner: actor.session.user.id
+          attrs.owner_email: {from: actor.session.user.email, as: lower}
+          attrs.project_id: project.id
+      - type: ownership
+        when: {type: service_account.created}
+        id: [id]
+        ts: {from: effective_at, as: unix}
+        set: {relation: creator, attrs.subject_type: service_account}
+        map:
+          subject: service_account.created.id
+          owner: actor.session.user.id
+          attrs.owner_email: {from: actor.session.user.email, as: lower}
+          attrs.project_id: project.id
+      - type: ownership
+        when: {type: project.created}
+        id: [id]
+        ts: {from: effective_at, as: unix}
+        set: {relation: creator, attrs.subject_type: ai_project}
+        map:
+          subject: project.created.id
+          owner: actor.session.user.id
+          attrs.owner_email: {from: actor.session.user.email, as: lower}
+          attrs.project_id: project.id
+
+  usage_completions.json:       # daily buckets, grouped by project, key and model
+    records: data
+    emit:
+      - type: ai_usage
+        each: results
+        each_optional: true
+        id: ["^start_time", api_key_id, model]
+        ts: {from: ^start_time, as: unix}
+        set: {attrs.bucket: 1d}
+        map:
+          credential: api_key_id
+          model: model
+          requests: num_model_requests
+          tokens_in: input_tokens
+          tokens_out: output_tokens
+          attrs.project_id: project_id
+
+  usage_completions_hourly.json:   # hourly buckets (optional export)
+    records: data
+    emit:
+      - type: ai_usage
+        each: results
+        each_optional: true
+        id: ["^start_time", api_key_id, model]
+        ts: {from: ^start_time, as: unix}
+        set: {attrs.bucket: 1h}
+        map:
+          credential: api_key_id
+          model: model
+          requests: num_model_requests
+          tokens_in: input_tokens
+          tokens_out: output_tokens
+          attrs.project_id: project_id

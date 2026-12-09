@@ -1,0 +1,62 @@
+[
+  {
+    "id": "00u4tnwlavyfErGPmpGX",
+    "status": "ACTIVE",
+    "created": "2024-02-01T09:00:00Z",
+    "activated": "2024-02-01T09:05:00Z",
+    "statusChanged": "2024-02-01T09:05:00Z",
+    "lastLogin": "2026-12-08T08:00:00Z",
+    "profile": {
+      "login": "omar.farooq@kestrel-fin.example",
+      "email": "Omar.F+okta@Kestrel-Fin.example",
+      "firstName": "Omar",
+      "lastName": "Farooq",
+      "department": "Sales"
+    }
+  },
+  {
+    "id": "00uafq0fjzLczbttOofL",
+    "status": "ACTIVE",
+    "created": "2024-02-01T09:00:00Z",
+    "activated": "2024-02-01T09:05:00Z",
+    "statusChanged": "2024-02-01T09:05:00Z",
+    "lastLogin": "2026-12-08T08:00:00Z",
+    "profile": {
+      "login": "carlos.m@kestrel-fin.example",
+      "email": "carlos.m@kestrel-fin.example",
+      "firstName": "Carlos",
+      "lastName": "Mendes",
+      "department": "Sales"
+    }
+  },
+  {
+    "id": "00u9H2WjQ5TY4MyWuUFj",
+    "status": "ACTIVE",
+    "created": "2024-02-01T09:00:00Z",
+    "activated": "2024-02-01T09:05:00Z",
+    "statusChanged": "2024-02-01T09:05:00Z",
+    "lastLogin": "2026-12-08T08:00:00Z",
+    "profile": {
+      "login": "priya.d@kestrel-fin.example",
+      "email": "priya.d@kestrel-fin.example",
+      "firstName": "Priya",
+      "lastName": "Das",
+      "department": "Marketing"
+    }
+  },
+  {
+    "id": "00usUNPjc01T5GOBUSZG",
+    "status": "ACTIVE",
+    "created": "2024-02-01T09:00:00Z",
+    "activated": "2024-02-01T09:05:00Z",
+    "statusChanged": "2024-02-01T09:05:00Z",
+    "lastLogin": "2026-10-14T16:00:00Z",
+    "profile": {
+      "login": "hugo.b@kestrel-fin.example",
+      "email": "hugo.b@kestrel-fin.example",
+      "firstName": "Hugo",
+      "lastName": "Brandt",
+      "department": "Sales"
+    }
+  }
+]

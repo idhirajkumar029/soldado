@@ -1,0 +1,93 @@
+# Okta (Management API and System Log exports) -> contract v0.2.
+# Fields and documentation links: docs/source-schemas.md, section "Okta".
+# Okta is a second identity source: its users resolve to the same persons as Entra users
+# (normalised email, then aliases), and a deprovisioned or suspended user disables the person.
+platform: okta
+files:
+  users.json:
+    records: "."
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created, as: iso}
+        set: {entity_type: account}
+        map:
+          entity_id: id
+          attrs.login: {from: profile.login, as: lower}
+          attrs.email: {from: profile.email, as: lower}
+          attrs.first_name: profile.firstName
+          attrs.last_name: profile.lastName
+          attrs.department: profile.department
+          attrs.status: status
+          # Assumption: DEPROVISIONED and SUSPENDED users count as disabled; any other
+          # status (ACTIVE, STAGED, PROVISIONED, RECOVERY, LOCKED_OUT, ...) as enabled.
+          attrs.enabled: {from: status, map: {DEPROVISIONED: false, SUSPENDED: false},
+                          default: true}
+          attrs.status_changed: {from: statusChanged, as: iso}
+          attrs.last_login: {from: lastLogin, as: iso}
+
+  groups.json:
+    records: "."
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: null
+        set: {entity_type: group}
+        map:
+          entity_id: id
+          attrs.display_name: profile.name
+          attrs.group_type: type
+
+  apps.json:
+    records: "."
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created, as: iso}
+        set: {entity_type: application, attrs.kind: sso_app}
+        map:
+          entity_id: id
+          attrs.display_name: label
+          attrs.app_name: name
+          attrs.status: status
+          attrs.sign_on_mode: signOnMode
+
+  app_assignments.json:         # Assumption: {appId, users: [AppUser]}, one entry per app
+    records: "."
+    emit:
+      - type: membership
+        each: users
+        id: ["^appId", id]
+        ts: {from: created, as: iso}
+        set: {relation: member, attrs.container_type: application}
+        map:
+          member: id
+          container: ^appId
+          attrs.scope: scope
+          attrs.status: status
+
+  system_log.json:
+    records: "."
+    emit:
+      - type: entity_snapshot
+        when: {eventType: user.lifecycle.deactivate}
+        each: target
+        id: ["^uuid", id]
+        ts: {from: ^published, as: iso}
+        set: {entity_type: account, attrs.change: disabled}
+        map:
+          entity_id: id
+          attrs.login: {from: alternateId, as: lower}
+          attrs.disabled_at: {from: ^published, as: iso}
+          attrs.disabled_by: ^actor.alternateId
+      - type: entity_snapshot
+        when: {eventType: user.lifecycle.suspend}
+        each: target
+        id: ["^uuid", id]
+        ts: {from: ^published, as: iso}
+        set: {entity_type: account, attrs.change: disabled}
+        map:
+          entity_id: id
+          attrs.login: {from: alternateId, as: lower}
+          attrs.disabled_at: {from: ^published, as: iso}
+          attrs.disabled_by: ^actor.alternateId

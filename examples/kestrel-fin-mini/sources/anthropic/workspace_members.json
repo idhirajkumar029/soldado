@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "type": "workspace_member",
+      "user_id": "user_01hjpU05mc4J1WRcQ1uhyMDJ",
+      "workspace_id": "wrkspc_01GQccOif7UuXUGfdWG5yP8Y",
+      "workspace_role": "workspace_admin"
+    },
+    {
+      "type": "workspace_member",
+      "user_id": "user_012OXtPAtLpByQxCGClbaNFD",
+      "workspace_id": "wrkspc_01ib2eNUS0hmi4Fs9Z6YkRYU",
+      "workspace_role": "workspace_developer"
+    },
+    {
+      "type": "workspace_member",
+      "user_id": "user_01pCWNX0D1lZEzgeiwBxfZCG",
+      "workspace_id": "wrkspc_017oe1wNWqku5Nr50DjqG96E",
+      "workspace_role": "workspace_developer"
+    }
+  ],
+  "has_more": false,
+  "first_id": "user_01hjpU05mc4J1WRcQ1uhyMDJ",
+  "last_id": "user_01pCWNX0D1lZEzgeiwBxfZCG"
+}

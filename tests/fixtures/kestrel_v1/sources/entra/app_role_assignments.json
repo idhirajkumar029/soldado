@@ -1,0 +1,44 @@
+{
+  "value": [
+    {
+      "principalId": "03c8d288-ecc4-4000-8000-b6a9de30a369",
+      "app": "MeetMinutes AI Notetaker",
+      "resource": "Microsoft Graph",
+      "appRole": "Calendars.Read",
+      "grantedBy": "tom.b@kestrel-fin.example",
+      "grantedDate": "2025-06-02"
+    },
+    {
+      "principalId": "0d696f2f-4df4-4000-8000-8f6bfe044c8b",
+      "app": "Eng Code Agent",
+      "resource": "Microsoft Graph",
+      "appRole": "Sites.Selected",
+      "grantedBy": "tom.b@kestrel-fin.example",
+      "grantedDate": "2025-06-02"
+    },
+    {
+      "principalId": "b71c933f-a54b-4000-8000-e30b72278378",
+      "app": "HR Helpdesk Bot",
+      "resource": "Microsoft Graph",
+      "appRole": "User.Read.All",
+      "grantedBy": "tom.b@kestrel-fin.example",
+      "grantedDate": "2025-06-02"
+    },
+    {
+      "principalId": "b71c933f-a54b-4000-8000-e30b72278378",
+      "app": "HR Helpdesk Bot",
+      "resource": "Microsoft Graph",
+      "appRole": "Mail.ReadWrite",
+      "grantedBy": "tom.b@kestrel-fin.example",
+      "grantedDate": "2025-06-02"
+    },
+    {
+      "principalId": "ed3ba10f-b405-4000-8000-a37bc8d649e4",
+      "app": "ITSM Triage Agent",
+      "resource": "Microsoft Graph",
+      "appRole": "Directory.Read.All",
+      "grantedBy": "tom.b@kestrel-fin.example",
+      "grantedDate": "2025-06-02"
+    }
+  ]
+}

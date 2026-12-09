@@ -1,0 +1,94 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "soldado"
+dynamic = ["version"]
+description = "Turns AI platform, identity and interaction exports into a provenance-tracked graph of who and what uses AI, offline."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Dhiraj Kumar" }]
+requires-python = ">=3.10"
+dependencies = ["networkx>=3.0", "pyyaml>=6.0", "pyvis>=0.3.2", "click>=8.0"]
+keywords = ["ai-governance", "identity", "graph", "provenance", "audit"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.optional-dependencies]
+nlp = ["spacy>=3.5"]
+# cyclonedx-bom: tools/sbom.sh only; never a runtime dependency.
+dev = ["pytest>=7", "ruff>=0.4", "cyclonedx-bom>=4"]
+
+[project.scripts]
+soldado = "soldado.cli:main"
+
+# Plug-ins register in this group (see docs/plugins.md):
+#   [project.entry-points."soldado.plugins"]
+#   example = "example_plugin"
+[project.entry-points."soldado.plugins"]
+
+[tool.hatch.version]
+path = "src/soldado/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/soldado"]
+
+# The sdist holds exactly these paths (plus pyproject.toml and PKG-INFO).
+[tool.hatch.build.targets.sdist]
+only-include = [
+  "src/soldado",
+  "tests/conftest.py",
+  "tests/support.py",
+  "tests/public",
+  "tests/fixtures",
+  "demo/README.md",
+  "demo/events.jsonl",
+  "demo/bad_events.jsonl",
+  "demo/config",
+  "examples/kestrel-fin-mini",
+  "docs/contract.md",
+  "docs/data-manifest.md",
+  "docs/graph.png",
+  "docs/plugins.md",
+  "docs/source-schemas.md",
+  "docs/vocabulary.md",
+  "tools/gen_data_manifest.py",
+  "tools/gen_vocabulary_doc.py",
+  "tools/sbom.sh",
+  "requirements-lock.txt",
+  "README.md",
+  "SECURITY.md",
+  "CONTRIBUTING.md",
+  "CODE_OF_CONDUCT.md",
+  "CHANGELOG.md",
+  "TRADEMARKS.md",
+  "LICENSE",
+  "NOTICE",
+]
+exclude = ["__pycache__", "*.pyc"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["video"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,229 @@
+# Microsoft Entra ID (Microsoft Graph exports) -> contract v0.2.
+# Fields and documentation links: docs/source-schemas.md, section "Microsoft Entra ID".
+platform: entra
+files:
+  users.json:
+    records: value
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: createdDateTime
+        set: {entity_type: account}
+        map:
+          entity_id: id
+          attrs.upn: {from: userPrincipalName, as: lower}
+          attrs.mail: {from: mail, as: lower}
+          attrs.display_name: displayName
+          attrs.department: department
+          attrs.job_title: jobTitle
+          attrs.enabled: accountEnabled
+          attrs.user_type: userType
+          attrs.employee_id: employeeId
+
+  groups.json:
+    records: value
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: null
+        set: {entity_type: group}
+        map:
+          entity_id: id
+          attrs.display_name: displayName
+          attrs.security_enabled: securityEnabled
+      - type: membership
+        each: members            # Assumption: members embedded as [{id}] ($expand=members)
+        each_optional: true
+        id: ["^id", id]
+        ts: null
+        set: {relation: member}
+        map:
+          member: id
+          container: ^id
+
+  role_definitions.json:
+    records: value
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: null
+        set: {entity_type: role}
+        map:
+          entity_id: id
+          attrs.display_name: displayName
+          attrs.template_id: templateId
+
+  role_assignments.json:
+    records: value
+    emit:
+      - type: membership
+        id: [id]
+        ts: null
+        set: {relation: role}
+        map:
+          member: principalId
+          container: roleDefinitionId
+          attrs.scope: directoryScopeId
+
+  role_eligibility_schedules.json:          # PIM eligibility
+    records: value
+    emit:
+      - type: membership
+        id: [id]
+        ts: scheduleInfo.startDateTime
+        set: {relation: eligible}
+        map:
+          member: principalId
+          container: roleDefinitionId
+          attrs.scope: directoryScopeId
+          attrs.status: status
+
+  applications.json:
+    records: value
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: createdDateTime
+        set: {entity_type: application}
+        map:
+          entity_id: appId
+          attrs.object_id: id
+          attrs.display_name: displayName
+          attrs.created_at: createdDateTime
+          attrs.sign_in_audience: signInAudience
+          attrs.tags: tags
+          attrs.credentials: {from: passwordCredentials, as: entra_credentials}
+
+  service_principals.json:
+    records: value
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: null
+        set: {entity_type: service_principal}
+        map:
+          entity_id: id
+          attrs.app_id: appId
+          attrs.display_name: displayName
+          attrs.sp_type: servicePrincipalType
+          attrs.enabled: accountEnabled
+          attrs.owner_org: appOwnerOrganizationId
+
+  app_owners.json:              # Assumption: one row per app, flattened from /owners
+    records: value
+    emit:
+      - type: ownership
+        each: owners
+        id: ["^appId", id]
+        ts: null
+        set: {relation: owner}
+        map:
+          subject: ^appId
+          owner: id
+          attrs.owner_upn: {from: userPrincipalName, as: lower}
+          attrs.on_service_principal: {from: ^servicePrincipalId, as: not_null}
+
+  oauth2_permission_grants.json:            # delegated permissions and user consent
+    records: value
+    emit:
+      - type: grant
+        id: [id]
+        ts: null
+        set: {grant_type: delegated}
+        map:
+          grantee: clientId
+          scopes: {from: scope, as: split}
+          consented_by: principalId
+          attrs.consent_type: consentType
+          attrs.resource: resourceId
+
+  app_role_assignments.json:                # application permissions (app-only)
+    records: value
+    emit:
+      - type: grant
+        id: [id]
+        ts: createdDateTime
+        set: {grant_type: application}
+        map:
+          grantee: principalId
+          scopes: {from: ".", as: app_role_scopes}
+          attrs.app_role_id: appRoleId
+          attrs.resource: resourceId
+          attrs.resource_name: resourceDisplayName
+
+  conditional_access_policies.json:
+    records: value
+    emit:
+      - type: policy_snapshot
+        id: [id]
+        ts: createdDateTime
+        map:
+          policy_id: id
+          state:
+            from: state
+            map: {enabled: enabled, disabled: disabled,
+                  enabledForReportingButNotEnforced: report_only}
+          include.users: conditions.users.includeUsers
+          include.groups: conditions.users.includeGroups
+          include.roles: conditions.users.includeRoles
+          include.applications: conditions.applications.includeApplications
+          exclude.users: conditions.users.excludeUsers
+          exclude.groups: conditions.users.excludeGroups
+          exclude.roles: conditions.users.excludeRoles
+          controls: grantControls.builtInControls
+          attrs.display_name: displayName
+          attrs.operator: grantControls.operator
+
+  signins.json:
+    records: value
+    emit:
+      - type: signin
+        id: [id]
+        ts: createdDateTime
+        map:
+          actor: {from: userPrincipalName, as: lower}
+          client_app_id: appId
+          ca_result: conditionalAccessStatus
+          risk_level: riskLevelDuringSignIn
+          # Beta-only fields: optional. Without them, only the Conditional Access
+          # policy and `ca_result` say how a sign-in was protected.
+          mfa_method:
+            from: authenticationRequirement
+            map: {singleFactorAuthentication: single_factor,
+                  multiFactorAuthentication: multi_factor}
+          attrs.auth_methods: {from: authenticationDetails, as: auth_methods}
+          attrs.user_id: userId
+          attrs.app_name: appDisplayName
+          attrs.error_code: status.errorCode
+          attrs.country: location.countryOrRegion
+
+  service_principal_signins.json:           # beta signIn, servicePrincipal / managedIdentity
+    records: value
+    emit:
+      - type: signin
+        id: [id]
+        ts: createdDateTime
+        set: {attrs.principal_type: service_principal}
+        map:
+          actor: servicePrincipalId
+          client_app_id: appId
+          ca_result: conditionalAccessStatus
+          risk_level: riskLevelDuringSignIn
+          attrs.sign_in_types: signInEventTypes
+          attrs.resource_id: resourceId
+          attrs.resource_name: resourceDisplayName
+          attrs.country: location.countryOrRegion
+
+  directory_audits.json:
+    records: value
+    emit:
+      - type: entity_snapshot
+        when: {activityDisplayName: Disable account}
+        each: targetResources
+        id: ["^id", id]
+        ts: ^activityDateTime
+        set: {entity_type: account, attrs.change: disabled}
+        map:
+          entity_id: id
+          attrs.upn: {from: userPrincipalName, as: lower}
+          attrs.disabled_at: {from: ^activityDateTime, as: iso}

@@ -1,0 +1,116 @@
+{
+  "data": [
+    {
+      "date": "2026-12-01",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 405000,
+      "output_tokens": 90800,
+      "requests": 1220
+    },
+    {
+      "date": "2026-12-01",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 1000,
+      "output_tokens": 200,
+      "requests": 3
+    },
+    {
+      "date": "2026-12-02",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 410000,
+      "output_tokens": 91600,
+      "requests": 1240
+    },
+    {
+      "date": "2026-12-02",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 1000,
+      "output_tokens": 200,
+      "requests": 3
+    },
+    {
+      "date": "2026-12-03",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 415000,
+      "output_tokens": 92400,
+      "requests": 1260
+    },
+    {
+      "date": "2026-12-03",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 1000,
+      "output_tokens": 200,
+      "requests": 3
+    },
+    {
+      "date": "2026-12-04",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 420000,
+      "output_tokens": 93200,
+      "requests": 1280
+    },
+    {
+      "date": "2026-12-04",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 1000,
+      "output_tokens": 200,
+      "requests": 3
+    },
+    {
+      "date": "2026-12-05",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 425000,
+      "output_tokens": 94000,
+      "requests": 1300
+    },
+    {
+      "date": "2026-12-05",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 1000,
+      "output_tokens": 200,
+      "requests": 3
+    },
+    {
+      "date": "2026-12-06",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 430000,
+      "output_tokens": 94800,
+      "requests": 1320
+    },
+    {
+      "date": "2026-12-06",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 2600000,
+      "output_tokens": 410000,
+      "requests": 5100
+    },
+    {
+      "date": "2026-12-07",
+      "project": "finance-copilot",
+      "api_key_id": "key_fin_app",
+      "input_tokens": 435000,
+      "output_tokens": 95600,
+      "requests": 1340
+    },
+    {
+      "date": "2026-12-07",
+      "project": "eng-agents",
+      "api_key_id": "key_legacy_dan",
+      "input_tokens": 2600000,
+      "output_tokens": 410000,
+      "requests": 5100
+    }
+  ]
+}

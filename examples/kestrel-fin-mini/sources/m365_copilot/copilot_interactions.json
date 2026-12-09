@@ -1,0 +1,86 @@
+[
+  {
+    "CreationTime": "2026-12-08T11:20:00",
+    "Id": "be5c3931-9d89-4098-ad3f-e2973ae46155",
+    "Operation": "CopilotInteraction",
+    "RecordType": 261,
+    "UserId": "sara.j@kestrel-fin.example",
+    "UserType": 0,
+    "Workload": "Copilot",
+    "CopilotEventData": {
+      "AppHost": "Excel",
+      "Contexts": [
+        {
+          "Id": "https://kestrel-fin.sharepoint.example/sites/finance/card_settlements_2026.xlsx",
+          "Type": "File"
+        }
+      ],
+      "ThreadId": "d1e0014e-4bdf-4851-8c5c-d43bf53e2c38",
+      "AccessedResources": [
+        {
+          "Id": "https://kestrel-fin.sharepoint.example/sites/finance/card_settlements_2026.xlsx",
+          "Name": "card_settlements_2026.xlsx",
+          "Type": "File",
+          "Action": "Read",
+          "SiteUrl": "https://kestrel-fin.sharepoint.example/sites/finance"
+        }
+      ]
+    }
+  },
+  {
+    "CreationTime": "2026-12-08T14:05:00",
+    "Id": "a3a51759-4f60-4846-80ef-5ec2841f92ca",
+    "Operation": "CopilotInteraction",
+    "RecordType": 261,
+    "UserId": "li.w@kestrel-fin.example",
+    "UserType": 0,
+    "Workload": "Copilot",
+    "CopilotEventData": {
+      "AppHost": "Word",
+      "Contexts": [
+        {
+          "Id": "https://kestrel-fin.sharepoint.example/sites/sales/untitled_notes.txt",
+          "Type": "File"
+        }
+      ],
+      "ThreadId": "95fb98f9-decb-410b-bbeb-0a98f748f931",
+      "AccessedResources": [
+        {
+          "Id": "https://kestrel-fin.sharepoint.example/sites/sales/untitled_notes.txt",
+          "Name": "untitled_notes.txt",
+          "Type": "File",
+          "Action": "Read",
+          "SiteUrl": "https://kestrel-fin.sharepoint.example/sites/sales"
+        }
+      ]
+    }
+  },
+  {
+    "CreationTime": "2026-12-08T10:00:00",
+    "Id": "5009c0a9-e54e-49e5-a9e8-2581edaf80f3",
+    "Operation": "CopilotInteraction",
+    "RecordType": 261,
+    "UserId": "raj.s@kestrel-fin.example",
+    "UserType": 0,
+    "Workload": "Copilot",
+    "CopilotEventData": {
+      "AppHost": "Excel",
+      "Contexts": [
+        {
+          "Id": "https://kestrel-fin.sharepoint.example/sites/finance/q3_expenses.xlsx",
+          "Type": "File"
+        }
+      ],
+      "ThreadId": "08a6ab0f-bf43-4e03-8075-5f64bba86df7",
+      "AccessedResources": [
+        {
+          "Id": "https://kestrel-fin.sharepoint.example/sites/finance/q3_expenses.xlsx",
+          "Name": "q3_expenses.xlsx",
+          "Type": "File",
+          "Action": "Read",
+          "SiteUrl": "https://kestrel-fin.sharepoint.example/sites/finance"
+        }
+      ]
+    }
+  }
+]

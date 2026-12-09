@@ -1,0 +1,203 @@
+{
+  "value": [
+    {
+      "id": "a2cf62ba-ba95-4810-b4eb-f4b6e1c60aa3",
+      "createdDateTime": "2026-12-08T09:09:00Z",
+      "userId": "25069de5-62d4-4000-8000-836913c6d9a5",
+      "userPrincipalName": "vikram.r@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.10",
+      "conditionalAccessStatus": "notApplied",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        }
+      ]
+    },
+    {
+      "id": "58f92dea-fd4b-4030-a79a-44dd23c49cae",
+      "createdDateTime": "2026-12-08T08:30:00Z",
+      "userId": "7acf4f9b-6371-4000-8000-3379d87a1853",
+      "userPrincipalName": "tom.b@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.11",
+      "conditionalAccessStatus": "success",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        },
+        {
+          "authenticationMethod": "Mobile app notification",
+          "succeeded": true
+        }
+      ]
+    },
+    {
+      "id": "213bca7f-d644-4e2f-8dec-6823fb5c9d56",
+      "createdDateTime": "2026-12-08T08:30:00Z",
+      "userId": "1ef938da-3a87-4000-8000-bbfde3ef5b5a",
+      "userPrincipalName": "asha.k@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.12",
+      "conditionalAccessStatus": "success",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        },
+        {
+          "authenticationMethod": "Mobile app notification",
+          "succeeded": true
+        }
+      ]
+    },
+    {
+      "id": "bdaaea00-a01d-416f-921a-e3e603a63966",
+      "createdDateTime": "2026-12-08T08:30:00Z",
+      "userId": "c3e382d1-b979-4000-8000-72ad22e0f1d0",
+      "userPrincipalName": "sara.j@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.13",
+      "conditionalAccessStatus": "success",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        },
+        {
+          "authenticationMethod": "Mobile app notification",
+          "succeeded": true
+        }
+      ]
+    },
+    {
+      "id": "29ca862d-6e45-45f5-816e-99b0e13e213e",
+      "createdDateTime": "2026-12-08T08:30:00Z",
+      "userId": "f888674c-febe-4000-8000-4a6c783c6cb6",
+      "userPrincipalName": "raj.s@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.14",
+      "conditionalAccessStatus": "success",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        },
+        {
+          "authenticationMethod": "Mobile app notification",
+          "succeeded": true
+        }
+      ]
+    },
+    {
+      "id": "d75d6769-aa4c-4c60-95a0-cce60e2ec40a",
+      "createdDateTime": "2026-12-08T08:30:00Z",
+      "userId": "4b1959de-f45f-4000-8000-a47fba9d4cf2",
+      "userPrincipalName": "ken.o@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.15",
+      "conditionalAccessStatus": "success",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        },
+        {
+          "authenticationMethod": "Mobile app notification",
+          "succeeded": true
+        }
+      ]
+    },
+    {
+      "id": "aba8b9b3-8185-497c-9edb-9109618177ff",
+      "createdDateTime": "2026-12-08T08:30:00Z",
+      "userId": "069dd884-75dc-4000-8000-577f93d71757",
+      "userPrincipalName": "li.w@kestrel-fin.example",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "appDisplayName": "Finance Copilot",
+      "ipAddress": "198.51.100.16",
+      "conditionalAccessStatus": "success",
+      "riskLevelDuringSignIn": "none",
+      "location": {
+        "city": "Gurugram",
+        "countryOrRegion": "IN"
+      },
+      "status": {
+        "errorCode": 0
+      },
+      "authenticationRequirement": "multiFactorAuthentication",
+      "authenticationDetails": [
+        {
+          "authenticationMethod": "Password",
+          "succeeded": true
+        },
+        {
+          "authenticationMethod": "Mobile app notification",
+          "succeeded": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+name: Release
+
+# Push a tag such as v0.5.0a1. The build is published to TestPyPI, installed from there and
+# checked, then published to PyPI once a maintainer approves the `pypi` environment. A GitHub
+# release follows, with the wheel, the sdist, a CycloneDX SBOM and their SHA-256 hashes.
+# Both indexes use Trusted Publishing (OpenID Connect): no API token is stored anywhere.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The tag matches the package version
+        run: |
+          version=$(python -c "import re, pathlib; print(re.search(r'__version__ = \"(.+)\"', pathlib.Path('src/soldado/__init__.py').read_text())[1])")
+          test "v$version" = "$GITHUB_REF_NAME" || { echo "::error::tag $GITHUB_REF_NAME, package $version"; exit 1; }
+      - name: Build and check
+        run: |
+          python -m pip install --upgrade pip build twine
+          python -m build
+          twine check --strict dist/*
+      - name: SBOM of the runtime dependencies
+        run: |
+          python -m pip install "cyclonedx-bom>=4"
+          mkdir sbom
+          tools/sbom.sh sbom/sbom.cdx.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sbom
+          path: sbom/
+          if-no-files-found: error
+
+  testpypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: testpypi
+      url: https://test.pypi.org/project/soldado/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          repository-url: https://test.pypi.org/legacy/
+
+  testpypi-install:
+    needs: testpypi
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install from TestPyPI and run
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          python -m venv /tmp/t
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            /tmp/t/bin/pip install --index-url https://test.pypi.org/simple/ \
+              --extra-index-url https://pypi.org/simple/ "soldado==$version" && break
+            sleep 30
+          done
+          /tmp/t/bin/soldado --version | grep -F "$version"
+
+  pypi:
+    needs: testpypi-install
+    runs-on: ubuntu-latest
+    environment:
+      # Configure required reviewers on this environment: the publish waits for approval.
+      name: pypi
+      url: https://pypi.org/project/soldado/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  github-release:
+    needs: pypi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: actions/download-artifact@v4
+        with:
+          name: sbom
+          path: sbom/
+      - name: Create the release with hashes and SBOM
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp sbom/sbom.cdx.json dist/
+          (cd dist && sha256sum * > SHA256SUMS)
+          cat dist/SHA256SUMS
+          version="${GITHUB_REF_NAME#v}"
+          pre=""
+          if echo "$version" | grep -qE '(a|b|rc)[0-9]+$'; then pre="--prerelease"; fi
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag \
+            $pre --title "Soldado $version" \
+            --notes "Changes: see CHANGELOG.md. Check downloads against SHA256SUMS; sbom.cdx.json lists the runtime dependencies (CycloneDX)."

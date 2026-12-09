@@ -1,0 +1,44 @@
+# Microsoft 365 Copilot (Graph licence details and unified audit log exports) -> contract v0.2.
+# Fields and documentation links: docs/source-schemas.md, section "Microsoft 365 Copilot".
+# Metadata only: the audit records carry no prompt or response text, and `Messages` sizes are
+# not read.
+platform: m365
+files:
+  seats.json:                   # Assumption: {userId, userPrincipalName, licenseDetails: [...]}
+    records: "."
+    emit:
+      - type: entity_snapshot
+        each: licenseDetails
+        each_optional: true
+        # Unconfirmed: the Copilot SKU part number.
+        each_when: {skuPartNumber: Microsoft_365_Copilot}
+        id: ["^userId", skuId]
+        ts: null
+        set: {entity_type: seat, attrs.product: copilot}
+        map:
+          entity_id: {from: ^userPrincipalName, as: lower}
+          attrs.assignee: {from: ^userPrincipalName, as: lower}
+          attrs.user_id: ^userId
+          attrs.sku_id: skuId
+          attrs.sku: skuPartNumber
+
+  copilot_interactions.json:    # audit RecordType 261, Operation CopilotInteraction
+    records: "."
+    emit:
+      - type: data_access
+        when: {Operation: CopilotInteraction}
+        each: CopilotEventData.AccessedResources
+        each_optional: true
+        id: ["^Id", Id]
+        ts: {from: ^CreationTime, as: iso}
+        set: {attrs.agent: m365-copilot, attrs.authority: delegated}
+        map:
+          actor: {from: ^UserId, as: lower}
+          resource: Id
+          operation: Action
+          attrs.resource_name: Name
+          attrs.resource_type: Type
+          attrs.label_id: SensitivityLabelId
+          attrs.site: SiteUrl
+          attrs.app_host: ^CopilotEventData.AppHost
+          attrs.thread_id: ^CopilotEventData.ThreadId

@@ -1,0 +1,56 @@
+[
+  {
+    "login": "meera-kestrel",
+    "id": 10000000,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "li-kestrel",
+    "id": 10000001,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "ken-kestrel",
+    "id": 10000002,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "dan-kestrel",
+    "id": 10000003,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "hugo-kestrel",
+    "id": 10000004,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "raj-kestrel",
+    "id": 10000005,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "maria-kestrel",
+    "id": 10000006,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "elena-kestrel",
+    "id": 10000007,
+    "type": "User",
+    "site_admin": false
+  },
+  {
+    "login": "omar-kestrel",
+    "id": 10000008,
+    "type": "User",
+    "site_admin": false
+  }
+]

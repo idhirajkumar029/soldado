@@ -1,0 +1,46 @@
+{
+  "value": [
+    {
+      "id": "c113338a-65e0-4000-8000-fa649fa7ef5e",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "displayName": "Finance Copilot",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true
+    },
+    {
+      "id": "03c8d288-ecc4-4000-8000-b6a9de30a369",
+      "appId": "b3bdfaa5-a600-4000-8000-273ecb3c1b90",
+      "displayName": "MeetMinutes AI Notetaker",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true
+    },
+    {
+      "id": "0d696f2f-4df4-4000-8000-8f6bfe044c8b",
+      "appId": "ff9e415c-9d36-4000-8000-9795cbdebc87",
+      "displayName": "Eng Code Agent",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true
+    },
+    {
+      "id": "b71c933f-a54b-4000-8000-e30b72278378",
+      "appId": "959feba5-8dad-4000-8000-5f6420e9d1d7",
+      "displayName": "HR Helpdesk Bot",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true
+    },
+    {
+      "id": "92092f04-ebde-4000-8000-88252c5018f2",
+      "appId": "7e10496c-4a01-4000-8000-58ab1739020c",
+      "displayName": "Sales Assistant",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true
+    },
+    {
+      "id": "ed3ba10f-b405-4000-8000-a37bc8d649e4",
+      "appId": "184b62c5-2a4e-4000-8000-731b3a2db61b",
+      "displayName": "ITSM Triage Agent",
+      "servicePrincipalType": "Application",
+      "accountEnabled": true
+    }
+  ]
+}
