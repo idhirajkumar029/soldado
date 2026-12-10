@@ -1,0 +1,61 @@
+{
+  "value": [
+    {
+      "id": "3e01aaa6-9949-4ac4-882c-c78ef88ede10",
+      "createdDateTime": "2026-12-07T02:14:00Z",
+      "signInEventTypes": [
+        "servicePrincipal"
+      ],
+      "appId": "b3bdfaa5-a600-4000-8000-273ecb3c1b90",
+      "servicePrincipalId": "8e81973e-0bec-47b0-b898-d190f9ebdacc",
+      "servicePrincipalName": "MeetMinutes AI Notetaker",
+      "resourceDisplayName": "Microsoft Graph",
+      "resourceId": "46e40990-30f9-4058-bf9d-52f90e8bec94",
+      "ipAddress": "203.0.113.77",
+      "location": {
+        "city": "Unknown",
+        "countryOrRegion": "NL"
+      },
+      "riskLevelDuringSignIn": "none",
+      "conditionalAccessStatus": "notApplied"
+    },
+    {
+      "id": "759eb559-0b94-4f3a-8b05-e1aeb153d69c",
+      "createdDateTime": "2026-12-08T06:00:00Z",
+      "signInEventTypes": [
+        "servicePrincipal"
+      ],
+      "appId": "5790f82e-c1d3-4cff-aa3a-f4d46b0a18e8",
+      "servicePrincipalId": "13deef86-ab10-41d0-b646-e1f40a097c97",
+      "servicePrincipalName": "fin-forecaster",
+      "resourceDisplayName": "Azure Key Vault",
+      "resourceId": "72218fdc-44df-46ff-a854-14242f733b05",
+      "ipAddress": "10.20.0.5",
+      "location": {
+        "city": "Pune",
+        "countryOrRegion": "IN"
+      },
+      "riskLevelDuringSignIn": "none",
+      "conditionalAccessStatus": "notApplied"
+    },
+    {
+      "id": "f637a468-5d38-4e06-8363-e5d900ed6b02",
+      "createdDateTime": "2026-12-08T07:00:00Z",
+      "signInEventTypes": [
+        "managedIdentity"
+      ],
+      "appId": "49952399-c4aa-4ac1-b7dc-76fb0f17a300",
+      "servicePrincipalId": "7f1b103c-df15-42b0-aab4-77d26415479c",
+      "servicePrincipalName": "kf-azure-summariser",
+      "resourceDisplayName": "Microsoft Cognitive Services",
+      "resourceId": "81f98b52-1905-4591-85b2-e75a0acd8be1",
+      "ipAddress": "10.20.0.9",
+      "location": {
+        "city": "Pune",
+        "countryOrRegion": "IN"
+      },
+      "riskLevelDuringSignIn": "none",
+      "conditionalAccessStatus": "notApplied"
+    }
+  ]
+}

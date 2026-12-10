@@ -1,0 +1,18 @@
+[
+  {
+    "@timestamp": 1787220000000,
+    "action": "personal_access_token.request_created",
+    "actor": "dan-kestrel",
+    "user": "dan-kestrel",
+    "org": "kestrel-fin",
+    "created_at": 1787220000000
+  },
+  {
+    "@timestamp": 1787302800000,
+    "action": "personal_access_token.access_granted",
+    "actor": "meera-kestrel",
+    "user": "dan-kestrel",
+    "org": "kestrel-fin",
+    "created_at": 1787302800000
+  }
+]

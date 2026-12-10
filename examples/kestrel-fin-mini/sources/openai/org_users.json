@@ -1,0 +1,80 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "object": "organization.user",
+      "id": "user-aDZeV7G5IfQHeVVEqZe2qpUW",
+      "name": "Tom Baker",
+      "email": "tom.b@kestrel-fin.example",
+      "role": "owner",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-noVPDF2yeE6RsXcNOPmeMjvq",
+      "name": "Adam Kowalski",
+      "email": "adam.k@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-PVStNKiaEdFrRgSnRFsTHsDD",
+      "name": "Raj Singh",
+      "email": "raj.s@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-DXh5Jmtf7EbsDe0G9Cryn687",
+      "name": "Vikram Rao",
+      "email": "vikram.r@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-neLfjVHq8xiM0OGr4hTxoF54",
+      "name": "Ken Ono",
+      "email": "ken.o@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-Fzbka8FRCztUjAwyuh1vauWv",
+      "name": "Dan Hughes",
+      "email": "dan.h@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-1zh87mTa5Vsqxezy3Lex7BWr",
+      "name": "Li Wei",
+      "email": "li.w@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-2drgd1QsO7jprBGumXxY9B4b",
+      "name": "Omar Farooq",
+      "email": "omar.f@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    },
+    {
+      "object": "organization.user",
+      "id": "user-ZWOz648JJnUfd7UACNWiP3sF",
+      "name": "Fatima Okoye",
+      "email": "fatima.o@kestrel-fin.example",
+      "role": "reader",
+      "added_at": 1756717200
+    }
+  ],
+  "first_id": "user-aDZeV7G5IfQHeVVEqZe2qpUW",
+  "last_id": "user-ZWOz648JJnUfd7UACNWiP3sF",
+  "has_more": false
+}

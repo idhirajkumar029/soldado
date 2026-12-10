@@ -1,0 +1,65 @@
+{
+  "value": [
+    {
+      "id": "fb813921-3716-4c16-b00f-d7bb4ecadea2",
+      "displayName": "Require MFA for all users",
+      "state": "enabled",
+      "createdDateTime": "2025-01-10T09:00:00Z",
+      "conditions": {
+        "users": {
+          "includeUsers": [
+            "All"
+          ],
+          "excludeUsers": [],
+          "includeGroups": [],
+          "excludeGroups": [
+            "d0a6ec17-9556-485e-a997-f351754a09cd"
+          ],
+          "includeRoles": [],
+          "excludeRoles": []
+        },
+        "applications": {
+          "includeApplications": [
+            "All"
+          ]
+        }
+      },
+      "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+          "mfa"
+        ]
+      }
+    },
+    {
+      "id": "d510bb04-32d9-4dcd-97bb-7d973ac4da9a",
+      "displayName": "Phishing-resistant MFA for admins",
+      "state": "enabled",
+      "createdDateTime": "2026-03-01T09:00:00Z",
+      "conditions": {
+        "users": {
+          "includeUsers": [],
+          "excludeUsers": [],
+          "includeGroups": [],
+          "excludeGroups": [],
+          "includeRoles": [
+            "62e90394-69f5-4237-9190-012177145e10",
+            "f28a1f50-f6e7-4571-818b-6a12f2af6b6c"
+          ],
+          "excludeRoles": []
+        },
+        "applications": {
+          "includeApplications": [
+            "All"
+          ]
+        }
+      },
+      "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+          "mfa"
+        ]
+      }
+    }
+  ]
+}

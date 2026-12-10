@@ -1,0 +1,80 @@
+{
+  "value": [
+    {
+      "id": "c38084a0-3d93-4d4c-804c-25d64affdcd1",
+      "displayName": "BU-Finance",
+      "securityEnabled": true,
+      "members": [
+        {
+          "id": "25069de5-62d4-4000-8000-836913c6d9a5"
+        },
+        {
+          "id": "c3e382d1-b979-4000-8000-72ad22e0f1d0"
+        },
+        {
+          "id": "f888674c-febe-4000-8000-4a6c783c6cb6"
+        },
+        {
+          "id": "6513270e-269e-4d37-b2a7-4de452e6b438"
+        },
+        {
+          "id": "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+        }
+      ]
+    },
+    {
+      "id": "8b5ab3ee-4265-4b31-9374-09029620bf0d",
+      "displayName": "BU-Engineering",
+      "securityEnabled": true,
+      "members": [
+        {
+          "id": "eabf4aa8-a914-4000-8000-a34ed93717b8"
+        },
+        {
+          "id": "069dd884-75dc-4000-8000-577f93d71757"
+        },
+        {
+          "id": "4b1959de-f45f-4000-8000-a47fba9d4cf2"
+        },
+        {
+          "id": "3d83869f-9614-4000-8000-46ead8e3a572"
+        }
+      ]
+    },
+    {
+      "id": "0f977044-218e-4b7b-958d-cdb46b446806",
+      "displayName": "BU-HR",
+      "securityEnabled": true,
+      "members": [
+        {
+          "id": "84f53429-cf04-4000-8000-7ef5b5fd0a11"
+        },
+        {
+          "id": "9531985d-5d9d-49f8-9818-e811892f902b"
+        }
+      ]
+    },
+    {
+      "id": "e5cfedfa-5a91-46f0-bd6b-881ae8f6e0bd",
+      "displayName": "BU-Sales",
+      "securityEnabled": true,
+      "members": [
+        {
+          "id": "6d29097b-9e79-4000-8000-711cf2868212"
+        },
+        {
+          "id": "36f675cc-81e7-4ef5-a8e2-5d940ed90475"
+        },
+        {
+          "id": "6b0d549b-6f03-475a-9600-a35a099950d8"
+        }
+      ]
+    },
+    {
+      "id": "d0a6ec17-9556-485e-a997-f351754a09cd",
+      "displayName": "CA-Exclusion-ServiceAccounts",
+      "securityEnabled": true,
+      "members": []
+    }
+  ]
+}

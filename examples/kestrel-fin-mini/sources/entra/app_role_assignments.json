@@ -1,0 +1,15 @@
+{
+  "value": [
+    {
+      "id": "lm7tOtHWnsCGRlrwZbqcabUGJmGEp7CgQ0PBQFI14zG",
+      "appRoleId": "e2a3a72e-5f79-4c64-b1b1-878b674786c9",
+      "appRoleValue": "Mail.ReadWrite",
+      "createdDateTime": "2025-11-15T10:00:00Z",
+      "principalDisplayName": "HR Helpdesk Bot",
+      "principalId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "principalType": "ServicePrincipal",
+      "resourceDisplayName": "Microsoft Graph",
+      "resourceId": "46e40990-30f9-4058-bf9d-52f90e8bec94"
+    }
+  ]
+}

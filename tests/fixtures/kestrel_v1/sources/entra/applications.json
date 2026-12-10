@@ -1,0 +1,106 @@
+{
+  "value": [
+    {
+      "id": "22875fbf-9967-4000-8000-2ae5de178d23",
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "displayName": "Finance Copilot",
+      "publisher": "first-party",
+      "tags": [
+        "AI"
+      ],
+      "notes": "Summaries and drafting for Finance",
+      "passwordCredentials": [
+        {
+          "keyId": "42160928-71e8-4000-8000-dec5cdc3e693",
+          "endDateTime": "2027-09-30T00:00:00Z",
+          "startDateTime": "2026-10-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "0b24ac96-7f4e-4000-8000-703bee54f190",
+      "appId": "b3bdfaa5-a600-4000-8000-273ecb3c1b90",
+      "displayName": "MeetMinutes AI Notetaker",
+      "publisher": "third-party",
+      "tags": [
+        "AI"
+      ],
+      "notes": "Meeting notes (vendor app)",
+      "passwordCredentials": [
+        {
+          "keyId": "00aeb210-6141-4000-8000-43c919069aa5",
+          "endDateTime": "2027-01-15T00:00:00Z",
+          "startDateTime": "2025-06-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "113a215f-bf09-4000-8000-415437b51250",
+      "appId": "ff9e415c-9d36-4000-8000-9795cbdebc87",
+      "displayName": "Eng Code Agent",
+      "publisher": "first-party",
+      "tags": [
+        "AI"
+      ],
+      "notes": "Code review helper (GitHub + SharePoint)",
+      "passwordCredentials": [
+        {
+          "keyId": "8fba6698-c1a2-4000-8000-a5782910c54c",
+          "endDateTime": "2027-09-30T00:00:00Z",
+          "startDateTime": "2025-06-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "776e077a-4392-4000-8000-60f2ca8ece9a",
+      "appId": "959feba5-8dad-4000-8000-5f6420e9d1d7",
+      "displayName": "HR Helpdesk Bot",
+      "publisher": "first-party",
+      "tags": [
+        "AI"
+      ],
+      "notes": "HR questions",
+      "passwordCredentials": [
+        {
+          "keyId": "fc45d6d8-6803-4000-8000-dc1e9fb32e65",
+          "endDateTime": "2027-09-30T00:00:00Z",
+          "startDateTime": "2026-10-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "035e5c2d-01f0-4000-8000-e94e3f3aaad4",
+      "appId": "7e10496c-4a01-4000-8000-58ab1739020c",
+      "displayName": "Sales Assistant",
+      "publisher": "third-party",
+      "tags": [
+        "AI"
+      ],
+      "notes": "Proposal drafting",
+      "passwordCredentials": [
+        {
+          "keyId": "a7dc7bd0-cf12-4000-8000-01cdf82f5735",
+          "endDateTime": "2027-09-30T00:00:00Z",
+          "startDateTime": "2026-10-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e8b994ae-e2e9-4000-8000-f0c75ebf0b27",
+      "appId": "184b62c5-2a4e-4000-8000-731b3a2db61b",
+      "displayName": "ITSM Triage Agent",
+      "publisher": "first-party",
+      "tags": [
+        "AI"
+      ],
+      "notes": "Routes security tickets in ServiceNow",
+      "passwordCredentials": [
+        {
+          "keyId": "de9216ed-367f-4000-8000-b2f5f76d33cb",
+          "endDateTime": "2027-09-30T00:00:00Z",
+          "startDateTime": "2026-10-01T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

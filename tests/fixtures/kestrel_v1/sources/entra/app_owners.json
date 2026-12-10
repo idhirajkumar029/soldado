@@ -1,0 +1,34 @@
+{
+  "value": [
+    {
+      "appId": "dc0d8515-6f4c-4000-8000-9bde162ab72b",
+      "app": "Finance Copilot",
+      "ownerId": "25069de5-62d4-4000-8000-836913c6d9a5",
+      "ownerUpn": "vikram.r@kestrel-fin.example"
+    },
+    {
+      "appId": "ff9e415c-9d36-4000-8000-9795cbdebc87",
+      "app": "Eng Code Agent",
+      "ownerId": "3d83869f-9614-4000-8000-46ead8e3a572",
+      "ownerUpn": "dan.h@kestrel-fin.example"
+    },
+    {
+      "appId": "959feba5-8dad-4000-8000-5f6420e9d1d7",
+      "app": "HR Helpdesk Bot",
+      "ownerId": "84f53429-cf04-4000-8000-7ef5b5fd0a11",
+      "ownerUpn": "nina.p@kestrel-fin.example"
+    },
+    {
+      "appId": "7e10496c-4a01-4000-8000-58ab1739020c",
+      "app": "Sales Assistant",
+      "ownerId": "6d29097b-9e79-4000-8000-711cf2868212",
+      "ownerUpn": "omar.f@kestrel-fin.example"
+    },
+    {
+      "appId": "184b62c5-2a4e-4000-8000-731b3a2db61b",
+      "app": "ITSM Triage Agent",
+      "ownerId": "1ef938da-3a87-4000-8000-bbfde3ef5b5a",
+      "ownerUpn": "asha.k@kestrel-fin.example"
+    }
+  ]
+}

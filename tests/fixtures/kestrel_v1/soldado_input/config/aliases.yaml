@@ -1,0 +1,129 @@
+identities:
+  asha.k@kestrel-fin.example:
+    aliases:
+    - Asha Kapoor
+    - asha
+    - akapoor
+    kind: human
+    tier: privileged
+  vikram.r@kestrel-fin.example:
+    aliases:
+    - Vikram Rao
+    - vikram
+    - vrao
+    - VRAO
+    kind: human
+    tier: privileged
+  meera.n@kestrel-fin.example:
+    aliases:
+    - Meera Nair
+    - meera
+    - mnair
+    kind: human
+    tier: elevated
+  tom.b@kestrel-fin.example:
+    aliases:
+    - Tom Baker
+    - tom
+    - tbaker
+    kind: human
+    tier: privileged
+  li.w@kestrel-fin.example:
+    aliases:
+    - Li Wei
+    - li
+    - lwei
+    kind: human
+    tier: standard
+  sara.j@kestrel-fin.example:
+    aliases:
+    - Sara James
+    - sara
+    - sjames
+    kind: human
+    tier: standard
+  omar.f@kestrel-fin.example:
+    aliases:
+    - Omar Farooq
+    - omar
+    - ofarooq
+    kind: human
+    tier: standard
+  nina.p@kestrel-fin.example:
+    aliases:
+    - Nina Patel
+    - nina
+    - npatel
+    kind: human
+    tier: elevated
+  raj.s@kestrel-fin.example:
+    aliases:
+    - Raj Singh
+    - rsingh
+    kind: human
+    tier: standard
+  elena.m@kestrel-fin.example:
+    aliases:
+    - Elena Morales
+    - elena
+    - emorales
+    kind: human
+    tier: elevated
+  ken.o@kestrel-fin.example:
+    aliases:
+    - Ken Ono
+    - ken
+    - kono
+    kind: human
+    tier: standard
+  priya.d@kestrel-fin.example:
+    aliases:
+    - Priya Das
+    - priya
+    - pdas
+    kind: human
+    tier: standard
+  dan.h@kestrel-fin.example:
+    aliases:
+    - Dan Hughes
+    - dan
+    - dhughes
+    kind: human
+    tier: elevated
+agents:
+  finance-copilot:
+    aliases:
+    - Finance Copilot
+    - FinanceCopilot
+    - app-dc0d85
+    can_use:
+    - search_sharepoint
+    - fetch_url
+    - read_file
+    - send_email
+  sales-assistant:
+    aliases:
+    - Sales Assistant
+    - SalesAssistant
+    can_use:
+    - search_sharepoint
+  eng-code-agent:
+    aliases:
+    - Eng Code Agent
+    - eng-agent
+    can_use:
+    - search_sharepoint
+    - github_read_repo
+    - http_post
+  hr-helpdesk-bot:
+    aliases:
+    - HR Helpdesk Bot
+    - hr-bot
+    can_use:
+    - search_sharepoint
+  itsm-triage-agent:
+    aliases:
+    - ITSM Triage Agent
+    - itsm-agent
+    can_use:
+    - create_ticket

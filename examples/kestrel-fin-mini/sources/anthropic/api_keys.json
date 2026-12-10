@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "type": "api_key",
+      "id": "apikey_01mE4lBYOvfZ8UzDzV",
+      "name": "lr-key-1",
+      "created_at": "2026-03-30T10:00:00Z",
+      "partial_key_hint": "sk-ant-api03-EXA...8fUk",
+      "status": "active",
+      "created_by": {
+        "id": "user_01hjpU05mc4J1WRcQ1uhyMDJ",
+        "type": "user"
+      },
+      "scope": {
+        "type": "workspace",
+        "workspace_id": "wrkspc_01GQccOif7UuXUGfdWG5yP8Y"
+      }
+    },
+    {
+      "type": "api_key",
+      "id": "apikey_01ibaZUPgHV7iB3m03",
+      "name": "hugo-personal",
+      "created_at": "2026-05-02T10:00:00Z",
+      "partial_key_hint": "sk-ant-api03-EXA...nbqn",
+      "status": "active",
+      "created_by": {
+        "id": "user_01pCWNX0D1lZEzgeiwBxfZCG",
+        "type": "user"
+      },
+      "scope": {
+        "type": "workspace",
+        "workspace_id": "wrkspc_017oe1wNWqku5Nr50DjqG96E"
+      }
+    }
+  ],
+  "has_more": false,
+  "first_id": "apikey_01mE4lBYOvfZ8UzDzV",
+  "last_id": "apikey_01ibaZUPgHV7iB3m03"
+}

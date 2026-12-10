@@ -1,0 +1,10 @@
+[
+  {
+    "id": "00gi6HWGK10Zb0RLZ5TR",
+    "type": "OKTA_GROUP",
+    "profile": {
+      "name": "Sales",
+      "description": "Sales business unit"
+    }
+  }
+]

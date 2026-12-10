@@ -1,0 +1,56 @@
+[
+  {
+    "login": "meera-kestrel",
+    "verified_domain_emails": [
+      "meera.n@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "li-kestrel",
+    "verified_domain_emails": [
+      "li.w@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "ken-kestrel",
+    "verified_domain_emails": [
+      "ken.o@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "dan-kestrel",
+    "verified_domain_emails": [
+      "dan.h@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "hugo-kestrel",
+    "verified_domain_emails": [
+      "hugo.b@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "raj-kestrel",
+    "verified_domain_emails": [
+      "raj.s@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "maria-kestrel",
+    "verified_domain_emails": [
+      "maria.g@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "elena-kestrel",
+    "verified_domain_emails": [
+      "elena.m@kestrel-fin.example"
+    ]
+  },
+  {
+    "login": "omar-kestrel",
+    "verified_domain_emails": [
+      "omar.f@kestrel-fin.example"
+    ]
+  }
+]

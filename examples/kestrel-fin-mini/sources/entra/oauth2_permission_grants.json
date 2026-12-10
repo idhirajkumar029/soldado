@@ -1,0 +1,20 @@
+{
+  "value": [
+    {
+      "id": "MGmSrCGIZEG8pSH4487q7J58m1CiAhzCueQpBenQtYh",
+      "clientId": "a170b338-3926-4059-b28c-105d1fb17c23",
+      "consentType": "AllPrincipals",
+      "principalId": null,
+      "resourceId": "46e40990-30f9-4058-bf9d-52f90e8bec94",
+      "scope": "User.Read Files.Read.All Mail.Send"
+    },
+    {
+      "id": "5Xj8TPQxjq4i9DoV8gz4FkQ1okTBGzvAmwufUxbvJDC",
+      "clientId": "830e07bc-1e39-4f10-92bd-4acefaecbd38",
+      "consentType": "AllPrincipals",
+      "principalId": null,
+      "resourceId": "46e40990-30f9-4058-bf9d-52f90e8bec94",
+      "scope": "Files.Read"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+name: Feature request
+description: A new source, field, output or improvement.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic examples only.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: For a new source, link the vendor's export documentation and list the fields.
+    validations:
+      required: true

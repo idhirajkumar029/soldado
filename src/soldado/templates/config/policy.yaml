@@ -1,0 +1,9 @@
+# Trust, sensitivity and allowed / grey / blocked lists. Written by `soldado init`.
+# Globs (*) are supported. Empty lists are fine: fill them in as you learn the estate.
+trusted_domains: []
+sensitive_resources: []
+egress_tools: [send_email, http_post, upload_file]
+platforms: {allowed: [], grey: [], blocked: []}
+tools: {allowed: [], grey: [], blocked: []}
+sources: {blocked: []}
+destinations: {blocked: []}

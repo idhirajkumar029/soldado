@@ -1,0 +1,22 @@
+{
+  "value": [
+    {
+      "id": "d3bf6d01-6bae-4b5b-844a-7034e77ffe48",
+      "principalId": "7acf4f9b-6371-4000-8000-3379d87a1853",
+      "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+      "directoryScopeId": "/"
+    },
+    {
+      "id": "2179b37d-806c-40b5-a0cf-ab4ceaefc4d2",
+      "principalId": "25069de5-62d4-4000-8000-836913c6d9a5",
+      "roleDefinitionId": "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
+      "directoryScopeId": "/"
+    },
+    {
+      "id": "82b33599-8604-4719-a6de-bfdb8825ae56",
+      "principalId": "eabf4aa8-a914-4000-8000-a34ed93717b8",
+      "roleDefinitionId": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+      "directoryScopeId": "/"
+    }
+  ]
+}

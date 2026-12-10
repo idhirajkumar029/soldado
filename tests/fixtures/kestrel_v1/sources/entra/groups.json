@@ -1,0 +1,49 @@
+{
+  "value": [
+    {
+      "id": "474cabd5-2076-4000-8000-c742c9cabfbc",
+      "displayName": "Finance-Admins",
+      "members": [
+        "25069de5-62d4-4000-8000-836913c6d9a5"
+      ]
+    },
+    {
+      "id": "b0e5aa05-b3c6-4000-8000-01cbbe952483",
+      "displayName": "Finance",
+      "members": [
+        "25069de5-62d4-4000-8000-836913c6d9a5",
+        "c3e382d1-b979-4000-8000-72ad22e0f1d0",
+        "f888674c-febe-4000-8000-4a6c783c6cb6"
+      ]
+    },
+    {
+      "id": "6884d535-fd0b-4000-8000-421672d80999",
+      "displayName": "Engineering",
+      "members": [
+        "eabf4aa8-a914-4000-8000-a34ed93717b8",
+        "069dd884-75dc-4000-8000-577f93d71757",
+        "4b1959de-f45f-4000-8000-a47fba9d4cf2",
+        "3d83869f-9614-4000-8000-46ead8e3a572"
+      ]
+    },
+    {
+      "id": "98355d1b-eb1f-4000-8000-b4205d177b19",
+      "displayName": "AI-Copilot-Pilot",
+      "members": [
+        "c3e382d1-b979-4000-8000-72ad22e0f1d0",
+        "f888674c-febe-4000-8000-4a6c783c6cb6",
+        "6d29097b-9e79-4000-8000-711cf2868212",
+        "3aaf629c-5bcc-4000-8000-b1c4325cbac5",
+        "069dd884-75dc-4000-8000-577f93d71757",
+        "4b1959de-f45f-4000-8000-a47fba9d4cf2",
+        "25069de5-62d4-4000-8000-836913c6d9a5",
+        "84f53429-cf04-4000-8000-7ef5b5fd0a11"
+      ]
+    },
+    {
+      "id": "0d2896b6-e74b-4000-8000-3f2795f07a19",
+      "displayName": "CA-Exclusion-ServiceAccounts",
+      "members": []
+    }
+  ]
+}

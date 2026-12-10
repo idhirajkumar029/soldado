@@ -1,0 +1,144 @@
+{
+  "value": [
+    {
+      "id": "1ef938da-3a87-4000-8000-bbfde3ef5b5a",
+      "userPrincipalName": "asha.k@kestrel-fin.example",
+      "displayName": "Asha Kapoor",
+      "mail": "asha.k@kestrel-fin.example",
+      "department": "Security",
+      "jobTitle": "Head of IAM",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "25069de5-62d4-4000-8000-836913c6d9a5",
+      "userPrincipalName": "vikram.r@kestrel-fin.example",
+      "displayName": "Vikram Rao",
+      "mail": "vikram.r@kestrel-fin.example",
+      "department": "Finance",
+      "jobTitle": "Finance Systems Admin",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "eabf4aa8-a914-4000-8000-a34ed93717b8",
+      "userPrincipalName": "meera.n@kestrel-fin.example",
+      "displayName": "Meera Nair",
+      "mail": "meera.n@kestrel-fin.example",
+      "department": "Engineering",
+      "jobTitle": "Platform Lead",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "7acf4f9b-6371-4000-8000-3379d87a1853",
+      "userPrincipalName": "tom.b@kestrel-fin.example",
+      "displayName": "Tom Baker",
+      "mail": "tom.b@kestrel-fin.example",
+      "department": "IT",
+      "jobTitle": "Global Admin",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "069dd884-75dc-4000-8000-577f93d71757",
+      "userPrincipalName": "li.w@kestrel-fin.example",
+      "displayName": "Li Wei",
+      "mail": "li.w@kestrel-fin.example",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "c3e382d1-b979-4000-8000-72ad22e0f1d0",
+      "userPrincipalName": "sara.j@kestrel-fin.example",
+      "displayName": "Sara James",
+      "mail": "sara.j@kestrel-fin.example",
+      "department": "Finance",
+      "jobTitle": "Financial Analyst",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "6d29097b-9e79-4000-8000-711cf2868212",
+      "userPrincipalName": "omar.f@kestrel-fin.example",
+      "displayName": "Omar Farooq",
+      "mail": "omar.f@kestrel-fin.example",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "84f53429-cf04-4000-8000-7ef5b5fd0a11",
+      "userPrincipalName": "nina.p@kestrel-fin.example",
+      "displayName": "Nina Patel",
+      "mail": "nina.p@kestrel-fin.example",
+      "department": "HR",
+      "jobTitle": "HR Business Partner",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "f888674c-febe-4000-8000-4a6c783c6cb6",
+      "userPrincipalName": "raj.s@kestrel-fin.example",
+      "displayName": "Raj Singh",
+      "mail": "raj.s@kestrel-fin.example",
+      "department": "Finance",
+      "jobTitle": "Financial Analyst",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "0f6e5887-0e40-4000-8000-d84b3c5e8495",
+      "userPrincipalName": "elena.m@kestrel-fin.example",
+      "displayName": "Elena Morales",
+      "mail": "elena.m@kestrel-fin.example",
+      "department": "Legal",
+      "jobTitle": "Counsel",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "4b1959de-f45f-4000-8000-a47fba9d4cf2",
+      "userPrincipalName": "ken.o@kestrel-fin.example",
+      "displayName": "Ken Ono",
+      "mail": "ken.o@kestrel-fin.example",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "3aaf629c-5bcc-4000-8000-b1c4325cbac5",
+      "userPrincipalName": "priya.d@kestrel-fin.example",
+      "displayName": "Priya Das",
+      "mail": "priya.d@kestrel-fin.example",
+      "department": "Marketing",
+      "jobTitle": "Marketing Manager",
+      "accountEnabled": true,
+      "userType": "Member"
+    },
+    {
+      "id": "3d83869f-9614-4000-8000-46ead8e3a572",
+      "userPrincipalName": "dan.h@kestrel-fin.example",
+      "displayName": "Dan Hughes",
+      "mail": "dan.h@kestrel-fin.example",
+      "department": "Engineering",
+      "jobTitle": "Former Staff Engineer",
+      "accountEnabled": false,
+      "userType": "Member"
+    },
+    {
+      "id": "df55b29e-d559-4000-8000-4e44116b4665",
+      "userPrincipalName": "j.contractor_partner.example#EXT#@kestrel-fin.example",
+      "displayName": "J Contractor (guest)",
+      "mail": "j.contractor@partner.example",
+      "department": null,
+      "jobTitle": "Contractor",
+      "accountEnabled": true,
+      "userType": "Guest"
+    }
+  ]
+}

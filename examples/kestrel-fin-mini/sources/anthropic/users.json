@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "type": "user",
+      "id": "user_01hjpU05mc4J1WRcQ1uhyMDJ",
+      "email": "elena.m@kestrel-fin.example",
+      "name": "Elena Morales",
+      "role": "developer",
+      "added_at": "2026-02-01T09:00:00Z"
+    },
+    {
+      "type": "user",
+      "id": "user_012OXtPAtLpByQxCGClbaNFD",
+      "email": "priya.d@kestrel-fin.example",
+      "name": "Priya Das",
+      "role": "developer",
+      "added_at": "2026-02-01T09:00:00Z"
+    },
+    {
+      "type": "user",
+      "id": "user_01pCWNX0D1lZEzgeiwBxfZCG",
+      "email": "hugo.b@kestrel-fin.example",
+      "name": "Hugo Brandt",
+      "role": "user",
+      "added_at": "2026-02-01T09:00:00Z"
+    }
+  ],
+  "has_more": false,
+  "first_id": "user_01hjpU05mc4J1WRcQ1uhyMDJ",
+  "last_id": "user_01pCWNX0D1lZEzgeiwBxfZCG"
+}

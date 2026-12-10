@@ -1,0 +1,14 @@
+# Who is who. Written by `soldado init`; edit freely.
+# Add aliases for handles that are not emails (a log's user name, a display name), and an
+# identity tier for the people whose AI activity needs a closer look.
+identities: {}
+#  first.last@example.com:
+#    aliases: ["flast", "First Last"]
+#    tier: standard            # standard | elevated | privileged
+
+# Agents seen in AI interaction logs, with the names other logs use for them.
+agents: {}
+#  finance-copilot:
+#    aliases: ["Finance Copilot"]
+#    app_id: <Entra appId>     # ties the agent to its Entra app
+#    can_use: [search_sharepoint, send_email]

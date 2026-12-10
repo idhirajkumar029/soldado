@@ -1,0 +1,53 @@
+{
+  "total_seats": 4,
+  "seats": [
+    {
+      "assignee": {
+        "login": "meera-kestrel",
+        "id": 10000000,
+        "type": "User"
+      },
+      "created_at": "2026-02-01T09:00:00Z",
+      "pending_cancellation_date": null,
+      "last_activity_at": "2026-12-08T10:00:00Z",
+      "last_activity_editor": "vscode/1.95.0/copilot/1.250.0",
+      "plan_type": "business"
+    },
+    {
+      "assignee": {
+        "login": "li-kestrel",
+        "id": 10000001,
+        "type": "User"
+      },
+      "created_at": "2026-02-01T09:00:00Z",
+      "pending_cancellation_date": null,
+      "last_activity_at": "2026-12-08T11:00:00Z",
+      "last_activity_editor": "vscode/1.95.0/copilot/1.250.0",
+      "plan_type": "business"
+    },
+    {
+      "assignee": {
+        "login": "ken-kestrel",
+        "id": 10000002,
+        "type": "User"
+      },
+      "created_at": "2026-02-01T09:00:00Z",
+      "pending_cancellation_date": null,
+      "last_activity_at": "2026-12-07T15:00:00Z",
+      "last_activity_editor": "vscode/1.95.0/copilot/1.250.0",
+      "plan_type": "business"
+    },
+    {
+      "assignee": {
+        "login": "hugo-kestrel",
+        "id": 10000004,
+        "type": "User"
+      },
+      "created_at": "2026-02-01T09:00:00Z",
+      "pending_cancellation_date": null,
+      "last_activity_at": "2026-10-14T16:30:00Z",
+      "last_activity_editor": "vscode/1.95.0/copilot/1.250.0",
+      "plan_type": "business"
+    }
+  ]
+}

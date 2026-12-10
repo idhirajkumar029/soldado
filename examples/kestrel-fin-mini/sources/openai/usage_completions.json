@@ -1,0 +1,2287 @@
+{
+  "object": "page",
+  "data": [
+    {
+      "object": "bucket",
+      "start_time": 1789862400,
+      "end_time": 1789948800,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 246795,
+          "output_tokens": 61698,
+          "num_model_requests": 934,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 281530,
+          "output_tokens": 70382,
+          "num_model_requests": 1066,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1702,
+          "output_tokens": 425,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1700,
+          "output_tokens": 425,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 293196,
+          "output_tokens": 73299,
+          "num_model_requests": 1110,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 295187,
+          "output_tokens": 73796,
+          "num_model_requests": 1118,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 308119,
+          "output_tokens": 77029,
+          "num_model_requests": 1167,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1789948800,
+      "end_time": 1790035200,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 324771,
+          "output_tokens": 81192,
+          "num_model_requests": 1230,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 250542,
+          "output_tokens": 62635,
+          "num_model_requests": 949,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1867,
+          "output_tokens": 466,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1789,
+          "output_tokens": 447,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 243881,
+          "output_tokens": 60970,
+          "num_model_requests": 923,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 250729,
+          "output_tokens": 62682,
+          "num_model_requests": 949,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 289782,
+          "output_tokens": 72445,
+          "num_model_requests": 1097,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790035200,
+      "end_time": 1790121600,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 332570,
+          "output_tokens": 83142,
+          "num_model_requests": 1259,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 325888,
+          "output_tokens": 81472,
+          "num_model_requests": 1234,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1694,
+          "output_tokens": 423,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1944,
+          "output_tokens": 486,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 287007,
+          "output_tokens": 71751,
+          "num_model_requests": 1087,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 335879,
+          "output_tokens": 83969,
+          "num_model_requests": 1272,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 244232,
+          "output_tokens": 61058,
+          "num_model_requests": 925,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790121600,
+      "end_time": 1790208000,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 331947,
+          "output_tokens": 82986,
+          "num_model_requests": 1257,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 270793,
+          "output_tokens": 67698,
+          "num_model_requests": 1025,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1695,
+          "output_tokens": 423,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1648,
+          "output_tokens": 412,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 245283,
+          "output_tokens": 61320,
+          "num_model_requests": 929,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 259877,
+          "output_tokens": 64969,
+          "num_model_requests": 984,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 326813,
+          "output_tokens": 81703,
+          "num_model_requests": 1237,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790208000,
+      "end_time": 1790294400,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 301152,
+          "output_tokens": 75288,
+          "num_model_requests": 1140,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 260359,
+          "output_tokens": 65089,
+          "num_model_requests": 986,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1980,
+          "output_tokens": 495,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1630,
+          "output_tokens": 407,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 279031,
+          "output_tokens": 69757,
+          "num_model_requests": 1056,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 293756,
+          "output_tokens": 73439,
+          "num_model_requests": 1112,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 258639,
+          "output_tokens": 64659,
+          "num_model_requests": 979,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790294400,
+      "end_time": 1790380800,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 287092,
+          "output_tokens": 71773,
+          "num_model_requests": 1087,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 303232,
+          "output_tokens": 75808,
+          "num_model_requests": 1148,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1706,
+          "output_tokens": 426,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1916,
+          "output_tokens": 479,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 321555,
+          "output_tokens": 80388,
+          "num_model_requests": 1218,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 309704,
+          "output_tokens": 77426,
+          "num_model_requests": 1173,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 251091,
+          "output_tokens": 62772,
+          "num_model_requests": 951,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790380800,
+      "end_time": 1790467200,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 306841,
+          "output_tokens": 76710,
+          "num_model_requests": 1162,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 302510,
+          "output_tokens": 75627,
+          "num_model_requests": 1145,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1890,
+          "output_tokens": 472,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1853,
+          "output_tokens": 463,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 276668,
+          "output_tokens": 69167,
+          "num_model_requests": 1047,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 262821,
+          "output_tokens": 65705,
+          "num_model_requests": 995,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 278661,
+          "output_tokens": 69665,
+          "num_model_requests": 1055,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790467200,
+      "end_time": 1790553600,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 275652,
+          "output_tokens": 68913,
+          "num_model_requests": 1044,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 254823,
+          "output_tokens": 63705,
+          "num_model_requests": 965,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1617,
+          "output_tokens": 404,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1683,
+          "output_tokens": 420,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 266729,
+          "output_tokens": 66682,
+          "num_model_requests": 1010,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 244008,
+          "output_tokens": 61002,
+          "num_model_requests": 924,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 316779,
+          "output_tokens": 79194,
+          "num_model_requests": 1199,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790553600,
+      "end_time": 1790640000,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 308329,
+          "output_tokens": 77082,
+          "num_model_requests": 1167,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 335834,
+          "output_tokens": 83958,
+          "num_model_requests": 1272,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1683,
+          "output_tokens": 420,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1933,
+          "output_tokens": 483,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 241192,
+          "output_tokens": 60298,
+          "num_model_requests": 913,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 325860,
+          "output_tokens": 81465,
+          "num_model_requests": 1234,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 282885,
+          "output_tokens": 70721,
+          "num_model_requests": 1071,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1790640000,
+      "end_time": 1790726400,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 311126,
+          "output_tokens": 77781,
+          "num_model_requests": 1178,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 278986,
+          "output_tokens": 69746,
+          "num_model_requests": 1056,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1675,
+          "output_tokens": 418,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1853,
+          "output_tokens": 463,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 272736,
+          "output_tokens": 68184,
+          "num_model_requests": 1033,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 248172,
+          "output_tokens": 62043,
+          "num_model_requests": 940,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 800,
+          "output_tokens": 200,
+          "num_model_requests": 3,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 243299,
+          "output_tokens": 60824,
+          "num_model_requests": 921,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1795564800,
+      "end_time": 1795651200,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 323391,
+          "output_tokens": 80847,
+          "num_model_requests": 1224,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 291969,
+          "output_tokens": 72992,
+          "num_model_requests": 1105,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1824,
+          "output_tokens": 456,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1797,
+          "output_tokens": 449,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 246634,
+          "output_tokens": 61658,
+          "num_model_requests": 934,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 282799,
+          "output_tokens": 70699,
+          "num_model_requests": 1071,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1621262,
+          "output_tokens": 405315,
+          "num_model_requests": 6141,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 281449,
+          "output_tokens": 70362,
+          "num_model_requests": 1066,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1795651200,
+      "end_time": 1795737600,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 309628,
+          "output_tokens": 77407,
+          "num_model_requests": 1172,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 297685,
+          "output_tokens": 74421,
+          "num_model_requests": 1127,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1663,
+          "output_tokens": 415,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1861,
+          "output_tokens": 465,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 295993,
+          "output_tokens": 73998,
+          "num_model_requests": 1121,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 249557,
+          "output_tokens": 62389,
+          "num_model_requests": 945,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1736956,
+          "output_tokens": 434239,
+          "num_model_requests": 6579,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 281708,
+          "output_tokens": 70427,
+          "num_model_requests": 1067,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1795737600,
+      "end_time": 1795824000,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 312918,
+          "output_tokens": 78229,
+          "num_model_requests": 1185,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 268433,
+          "output_tokens": 67108,
+          "num_model_requests": 1016,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1767,
+          "output_tokens": 441,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1716,
+          "output_tokens": 429,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 310024,
+          "output_tokens": 77506,
+          "num_model_requests": 1174,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 272253,
+          "output_tokens": 68063,
+          "num_model_requests": 1031,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1687628,
+          "output_tokens": 421907,
+          "num_model_requests": 6392,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 272752,
+          "output_tokens": 68188,
+          "num_model_requests": 1033,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1795824000,
+      "end_time": 1795910400,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 318153,
+          "output_tokens": 79538,
+          "num_model_requests": 1205,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 299403,
+          "output_tokens": 74850,
+          "num_model_requests": 1134,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1961,
+          "output_tokens": 490,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1745,
+          "output_tokens": 436,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 283419,
+          "output_tokens": 70854,
+          "num_model_requests": 1073,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 283667,
+          "output_tokens": 70916,
+          "num_model_requests": 1074,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1603819,
+          "output_tokens": 400954,
+          "num_model_requests": 6075,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 320390,
+          "output_tokens": 80097,
+          "num_model_requests": 1213,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1795910400,
+      "end_time": 1795996800,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 324118,
+          "output_tokens": 81029,
+          "num_model_requests": 1227,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 278144,
+          "output_tokens": 69536,
+          "num_model_requests": 1053,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1863,
+          "output_tokens": 465,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1680,
+          "output_tokens": 420,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 280970,
+          "output_tokens": 70242,
+          "num_model_requests": 1064,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 316339,
+          "output_tokens": 79084,
+          "num_model_requests": 1198,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1684928,
+          "output_tokens": 421232,
+          "num_model_requests": 6382,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 240616,
+          "output_tokens": 60154,
+          "num_model_requests": 911,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1795996800,
+      "end_time": 1796083200,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 285524,
+          "output_tokens": 71381,
+          "num_model_requests": 1081,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 334542,
+          "output_tokens": 83635,
+          "num_model_requests": 1267,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1664,
+          "output_tokens": 416,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1772,
+          "output_tokens": 443,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 251904,
+          "output_tokens": 62976,
+          "num_model_requests": 954,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 326021,
+          "output_tokens": 81505,
+          "num_model_requests": 1234,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1618976,
+          "output_tokens": 404744,
+          "num_model_requests": 6132,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 300585,
+          "output_tokens": 75146,
+          "num_model_requests": 1138,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796083200,
+      "end_time": 1796169600,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 332572,
+          "output_tokens": 83143,
+          "num_model_requests": 1259,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 278244,
+          "output_tokens": 69561,
+          "num_model_requests": 1053,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1788,
+          "output_tokens": 447,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1916,
+          "output_tokens": 479,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 257044,
+          "output_tokens": 64261,
+          "num_model_requests": 973,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 253628,
+          "output_tokens": 63407,
+          "num_model_requests": 960,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1603110,
+          "output_tokens": 400777,
+          "num_model_requests": 6072,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 297833,
+          "output_tokens": 74458,
+          "num_model_requests": 1128,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796169600,
+      "end_time": 1796256000,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 254941,
+          "output_tokens": 63735,
+          "num_model_requests": 965,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 307178,
+          "output_tokens": 76794,
+          "num_model_requests": 1163,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1929,
+          "output_tokens": 482,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1972,
+          "output_tokens": 493,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 281598,
+          "output_tokens": 70399,
+          "num_model_requests": 1066,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 249335,
+          "output_tokens": 62333,
+          "num_model_requests": 944,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1720137,
+          "output_tokens": 430034,
+          "num_model_requests": 6515,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 278885,
+          "output_tokens": 69721,
+          "num_model_requests": 1056,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796256000,
+      "end_time": 1796342400,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 317305,
+          "output_tokens": 79326,
+          "num_model_requests": 1201,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 292896,
+          "output_tokens": 73224,
+          "num_model_requests": 1109,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1669,
+          "output_tokens": 417,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1659,
+          "output_tokens": 414,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 276484,
+          "output_tokens": 69121,
+          "num_model_requests": 1047,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 269705,
+          "output_tokens": 67426,
+          "num_model_requests": 1021,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1633934,
+          "output_tokens": 408483,
+          "num_model_requests": 6189,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 258012,
+          "output_tokens": 64503,
+          "num_model_requests": 977,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796342400,
+      "end_time": 1796428800,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 247035,
+          "output_tokens": 61758,
+          "num_model_requests": 935,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 251407,
+          "output_tokens": 62851,
+          "num_model_requests": 952,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1756,
+          "output_tokens": 439,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1800,
+          "output_tokens": 450,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 319016,
+          "output_tokens": 79754,
+          "num_model_requests": 1208,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 324390,
+          "output_tokens": 81097,
+          "num_model_requests": 1228,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1641384,
+          "output_tokens": 410346,
+          "num_model_requests": 6217,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 253280,
+          "output_tokens": 63320,
+          "num_model_requests": 959,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796428800,
+      "end_time": 1796515200,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 327796,
+          "output_tokens": 81949,
+          "num_model_requests": 1241,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 244560,
+          "output_tokens": 61140,
+          "num_model_requests": 926,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1999,
+          "output_tokens": 499,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1973,
+          "output_tokens": 493,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 290618,
+          "output_tokens": 72654,
+          "num_model_requests": 1100,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 272980,
+          "output_tokens": 68245,
+          "num_model_requests": 1034,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1611192,
+          "output_tokens": 402798,
+          "num_model_requests": 6103,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 306727,
+          "output_tokens": 76681,
+          "num_model_requests": 1161,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796515200,
+      "end_time": 1796601600,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 280673,
+          "output_tokens": 70168,
+          "num_model_requests": 1063,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 249048,
+          "output_tokens": 62262,
+          "num_model_requests": 943,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1969,
+          "output_tokens": 492,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1891,
+          "output_tokens": 472,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 305047,
+          "output_tokens": 76261,
+          "num_model_requests": 1155,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 312164,
+          "output_tokens": 78041,
+          "num_model_requests": 1182,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1633612,
+          "output_tokens": 408403,
+          "num_model_requests": 6187,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 322399,
+          "output_tokens": 80599,
+          "num_model_requests": 1221,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796601600,
+      "end_time": 1796688000,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 329819,
+          "output_tokens": 82454,
+          "num_model_requests": 1249,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 263285,
+          "output_tokens": 65821,
+          "num_model_requests": 997,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1853,
+          "output_tokens": 463,
+          "num_model_requests": 7,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1765,
+          "output_tokens": 441,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 304458,
+          "output_tokens": 76114,
+          "num_model_requests": 1153,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 328745,
+          "output_tokens": 82186,
+          "num_model_requests": 1245,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1641127,
+          "output_tokens": 410281,
+          "num_model_requests": 6216,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 289592,
+          "output_tokens": 72398,
+          "num_model_requests": 1096,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    },
+    {
+      "object": "bucket",
+      "start_time": 1796688000,
+      "end_time": 1796774400,
+      "results": [
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 259184,
+          "output_tokens": 64796,
+          "num_model_requests": 981,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_ljoQoaF1LlqsajAI",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 299288,
+          "output_tokens": 74822,
+          "num_model_requests": 1133,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_8iS2G8NPRVdD53X8",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1688,
+          "output_tokens": 422,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_zzzzgEOzdmenCkhv",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1616,
+          "output_tokens": 404,
+          "num_model_requests": 6,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_KjIg8xNbe3nNyjOq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 281916,
+          "output_tokens": 70479,
+          "num_model_requests": 1067,
+          "project_id": "proj_d67JikEAvstqVVPqzPptEJQz",
+          "user_id": null,
+          "api_key_id": "key_Ehh2FDEEtfjgVvVq",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 294304,
+          "output_tokens": 73576,
+          "num_model_requests": 1114,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_Hbn88HxjSI6bWHtP",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 1632816,
+          "output_tokens": 408204,
+          "num_model_requests": 6184,
+          "project_id": "proj_mpflvJfupxqZKm4bV3AyAVHn",
+          "user_id": null,
+          "api_key_id": "key_qHx6kwXoIIXGvOoN",
+          "model": "gpt-4o",
+          "batch": false
+        },
+        {
+          "object": "organization.usage.completions.result",
+          "input_tokens": 277665,
+          "output_tokens": 69416,
+          "num_model_requests": 1051,
+          "project_id": "proj_r5pyzPCB9t2039bicBTW5ZE9",
+          "user_id": null,
+          "api_key_id": "key_SM9wCZ7Uw9xfogoE",
+          "model": "gpt-4o",
+          "batch": false
+        }
+      ]
+    }
+  ],
+  "has_more": false,
+  "next_page": null
+}

@@ -1,0 +1,34 @@
+{
+  "value": [
+    {
+      "roleDefinition": "Global Administrator",
+      "principalId": "7acf4f9b-6371-4000-8000-3379d87a1853",
+      "principalUpn": "tom.b@kestrel-fin.example",
+      "assignmentType": "active"
+    },
+    {
+      "roleDefinition": "Privileged Role Administrator",
+      "principalId": "1ef938da-3a87-4000-8000-bbfde3ef5b5a",
+      "principalUpn": "asha.k@kestrel-fin.example",
+      "assignmentType": "eligible"
+    },
+    {
+      "roleDefinition": "Application Administrator",
+      "principalId": "eabf4aa8-a914-4000-8000-a34ed93717b8",
+      "principalUpn": "meera.n@kestrel-fin.example",
+      "assignmentType": "active"
+    },
+    {
+      "roleDefinition": "Application Administrator",
+      "principalId": "25069de5-62d4-4000-8000-836913c6d9a5",
+      "principalUpn": "vikram.r@kestrel-fin.example",
+      "assignmentType": "eligible"
+    },
+    {
+      "roleDefinition": "SharePoint Administrator",
+      "principalId": "25069de5-62d4-4000-8000-836913c6d9a5",
+      "principalUpn": "vikram.r@kestrel-fin.example",
+      "assignmentType": "active"
+    }
+  ]
+}

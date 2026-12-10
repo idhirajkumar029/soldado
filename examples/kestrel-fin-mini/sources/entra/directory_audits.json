@@ -1,0 +1,28 @@
+{
+  "value": [
+    {
+      "id": "8c0d0033-fc23-45a9-b8fd-d20854348156",
+      "activityDateTime": "2026-09-30T17:00:00Z",
+      "activityDisplayName": "Update user",
+      "category": "UserManagement",
+      "targetResources": [
+        {
+          "id": "3d83869f-9614-4000-8000-46ead8e3a572",
+          "userPrincipalName": "dan.h@kestrel-fin.example"
+        }
+      ]
+    },
+    {
+      "id": "f735efe6-08d1-4011-be94-0bb452d31e1b",
+      "activityDateTime": "2026-10-15T17:00:00Z",
+      "activityDisplayName": "Update user",
+      "category": "UserManagement",
+      "targetResources": [
+        {
+          "id": "6b0d549b-6f03-475a-9600-a35a099950d8",
+          "userPrincipalName": "hugo.b@kestrel-fin.example"
+        }
+      ]
+    }
+  ]
+}

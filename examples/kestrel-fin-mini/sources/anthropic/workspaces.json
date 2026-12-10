@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "type": "workspace",
+      "id": "wrkspc_01GQccOif7UuXUGfdWG5yP8Y",
+      "name": "Legal Research",
+      "created_at": "2026-02-01T09:00:00Z",
+      "archived_at": null
+    },
+    {
+      "type": "workspace",
+      "id": "wrkspc_01ib2eNUS0hmi4Fs9Z6YkRYU",
+      "name": "Marketing Lab",
+      "created_at": "2026-02-01T09:00:00Z",
+      "archived_at": null
+    },
+    {
+      "type": "workspace",
+      "id": "wrkspc_017oe1wNWqku5Nr50DjqG96E",
+      "name": "Sales Lab",
+      "created_at": "2026-02-01T09:00:00Z",
+      "archived_at": null
+    }
+  ],
+  "has_more": false,
+  "first_id": "wrkspc_01GQccOif7UuXUGfdWG5yP8Y",
+  "last_id": "wrkspc_017oe1wNWqku5Nr50DjqG96E"
+}

@@ -1,0 +1,76 @@
+# Anthropic (Admin API and Usage report exports) -> contract v0.2.
+# Fields and documentation links: docs/source-schemas.md, section "Anthropic".
+# Keys are kept by id and last four characters only: `partial_key_hint` never leaves this file.
+platform: anthropic
+files:
+  users.json:
+    records: data
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: added_at, as: iso}
+        set: {entity_type: account}
+        map:
+          entity_id: id
+          attrs.email: {from: email, as: lower}
+          attrs.display_name: name
+          attrs.role: role
+
+  workspaces.json:
+    records: data
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created_at, as: iso}
+        set: {entity_type: ai_project, attrs.kind: workspace}
+        map:
+          entity_id: id
+          attrs.display_name: name
+          attrs.archived_at: {from: archived_at, as: iso}
+
+  workspace_members.json:
+    records: data
+    emit:
+      - type: membership
+        id: [workspace_id, user_id]
+        ts: null
+        set: {relation: workspace_member}
+        map:
+          member: user_id
+          container: workspace_id
+          attrs.role: workspace_role
+
+  api_keys.json:
+    records: data
+    emit:
+      - type: entity_snapshot
+        id: [id]
+        ts: {from: created_at, as: iso}
+        set: {entity_type: credential, attrs.kind: api_key}
+        map:
+          entity_id: id
+          attrs.display_name: name
+          attrs.last4: {from: partial_key_hint, as: last4}
+          attrs.status: status
+          attrs.created_at: {from: created_at, as: iso}
+          attrs.project_id: scope.workspace_id
+          # Assumption: Anthropic keys have no owner field; the creator is the owner.
+          attrs.owner_type: created_by.type
+          attrs.owner_user_id: created_by.id
+
+  usage_messages.json:          # daily buckets, grouped by api_key_id, workspace_id and model
+    records: data
+    emit:
+      - type: ai_usage
+        each: results
+        each_optional: true
+        id: ["^starting_at", api_key_id, model]
+        ts: {from: ^starting_at, as: iso}
+        set: {attrs.bucket: 1d}
+        map:
+          credential: api_key_id
+          model: model
+          tokens_in: uncached_input_tokens
+          tokens_out: output_tokens
+          attrs.cache_read_input_tokens: cache_read_input_tokens
+          attrs.project_id: workspace_id

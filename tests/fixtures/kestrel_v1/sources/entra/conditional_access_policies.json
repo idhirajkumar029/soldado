@@ -1,0 +1,43 @@
+{
+  "value": [
+    {
+      "id": "cbfc945c-4365-4000-8000-f86a1e581f68",
+      "displayName": "Require MFA for all users",
+      "state": "enabled",
+      "grantControls": [
+        "mfa"
+      ],
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "CA-Exclusion-ServiceAccounts"
+      ],
+      "excludeUsers": []
+    },
+    {
+      "id": "a24440a2-2a07-4000-8000-c318e55b29a0",
+      "displayName": "Phishing-resistant MFA for admins",
+      "state": "reportOnly",
+      "grantControls": [
+        "authenticationStrength:phishingResistant"
+      ],
+      "includeRoles": [
+        "Global Administrator",
+        "SharePoint Administrator",
+        "Application Administrator"
+      ]
+    },
+    {
+      "id": "b04da0d7-323f-4000-8000-15d6ec1de46c",
+      "displayName": "Block legacy authentication",
+      "state": "enabled",
+      "grantControls": [
+        "block"
+      ],
+      "includeUsers": [
+        "All"
+      ]
+    }
+  ]
+}

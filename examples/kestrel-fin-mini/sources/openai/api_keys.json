@@ -1,0 +1,201 @@
+{
+  "proj_d67JikEAvstqVVPqzPptEJQz": {
+    "object": "list",
+    "data": [
+      {
+        "object": "organization.project.api_key",
+        "id": "key_ljoQoaF1LlqsajAI",
+        "name": "fin-app-key",
+        "created_at": 1772013600,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...xNKu",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-DXh5Jmtf7EbsDe0G9Cryn687",
+            "email": "vikram.r@kestrel-fin.example",
+            "name": "Vikram Rao",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      },
+      {
+        "object": "organization.project.api_key",
+        "id": "key_8iS2G8NPRVdD53X8",
+        "name": "prod-key-2",
+        "created_at": 1781085600,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...3RZJ",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-noVPDF2yeE6RsXcNOPmeMjvq",
+            "email": "adam.k@kestrel-fin.example",
+            "name": "Adam Kowalski",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      },
+      {
+        "object": "organization.project.api_key",
+        "id": "key_zzzzgEOzdmenCkhv",
+        "name": "fc-dev",
+        "created_at": 1785751200,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...Mdga",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-PVStNKiaEdFrRgSnRFsTHsDD",
+            "email": "raj.s@kestrel-fin.example",
+            "name": "Raj Singh",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      },
+      {
+        "object": "organization.project.api_key",
+        "id": "key_KjIg8xNbe3nNyjOq",
+        "name": "fc-test",
+        "created_at": 1785837600,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...9wMx",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-PVStNKiaEdFrRgSnRFsTHsDD",
+            "email": "raj.s@kestrel-fin.example",
+            "name": "Raj Singh",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      },
+      {
+        "object": "organization.project.api_key",
+        "id": "key_Ehh2FDEEtfjgVvVq",
+        "name": "fc-prod",
+        "created_at": 1785920400,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...E1Sk",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-PVStNKiaEdFrRgSnRFsTHsDD",
+            "email": "raj.s@kestrel-fin.example",
+            "name": "Raj Singh",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      }
+    ],
+    "first_id": "key_ljoQoaF1LlqsajAI",
+    "last_id": "key_Ehh2FDEEtfjgVvVq",
+    "has_more": false
+  },
+  "proj_mpflvJfupxqZKm4bV3AyAVHn": {
+    "object": "list",
+    "data": [
+      {
+        "object": "organization.project.api_key",
+        "id": "key_Hbn88HxjSI6bWHtP",
+        "name": "eng-doc-key",
+        "created_at": 1776679200,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...3fS2",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-neLfjVHq8xiM0OGr4hTxoF54",
+            "email": "ken.o@kestrel-fin.example",
+            "name": "Ken Ono",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      },
+      {
+        "object": "organization.project.api_key",
+        "id": "key_qHx6kwXoIIXGvOoN",
+        "name": "dan-sandbox",
+        "created_at": 1762941600,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...ZYW2",
+        "owner": {
+          "type": "user",
+          "user": {
+            "id": "user-Fzbka8FRCztUjAwyuh1vauWv",
+            "email": "dan.h@kestrel-fin.example",
+            "name": "Dan Hughes",
+            "role": "member",
+            "created_at": 1756717200
+          }
+        }
+      }
+    ],
+    "first_id": "key_Hbn88HxjSI6bWHtP",
+    "last_id": "key_qHx6kwXoIIXGvOoN",
+    "has_more": false
+  },
+  "proj_r5pyzPCB9t2039bicBTW5ZE9": {
+    "object": "list",
+    "data": [
+      {
+        "object": "organization.project.api_key",
+        "id": "key_SM9wCZ7Uw9xfogoE",
+        "name": "hrsvc-key",
+        "created_at": 1788602400,
+        "last_used_at": 1796770800,
+        "redacted_value": "sk-proj-EXAMPLE...mvnE",
+        "owner": {
+          "type": "service_account",
+          "service_account": {
+            "id": "svc_acct_Qd8Mj7zdnbMjAdTdlzC5",
+            "name": "hr-policy-svc",
+            "role": "member",
+            "created_at": 1788602400
+          }
+        }
+      }
+    ],
+    "first_id": "key_SM9wCZ7Uw9xfogoE",
+    "last_id": "key_SM9wCZ7Uw9xfogoE",
+    "has_more": false
+  },
+  "proj_Rg80USP2W5DfJXcaYioK6cPT": {
+    "object": "list",
+    "data": [],
+    "first_id": "key_mZp0zVZomHFwUbbY",
+    "last_id": "key_mZp0zVZomHFwUbbY",
+    "has_more": false
+  },
+  "proj_oYMaaItDr9uP14pEHpJpb9AT": {
+    "object": "list",
+    "data": [
+      {
+        "object": "organization.project.api_key",
+        "id": "key_N5N1aE6PwZPf1Qh6",
+        "name": "ops-bot-key",
+        "created_at": 1792490400,
+        "last_used_at": null,
+        "redacted_value": "sk-proj-EXAMPLE...yYTW",
+        "owner": {
+          "type": "service_account",
+          "service_account": {
+            "id": "svc_acct_SvTAxRzmaZsV2GenFmtX",
+            "name": "ops-automation-bot",
+            "role": "member",
+            "created_at": 1792490400
+          }
+        }
+      }
+    ],
+    "first_id": "key_N5N1aE6PwZPf1Qh6",
+    "last_id": "key_N5N1aE6PwZPf1Qh6",
+    "has_more": false
+  }
+}

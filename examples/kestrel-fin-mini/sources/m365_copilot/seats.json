@@ -1,0 +1,52 @@
+[
+  {
+    "userId": "c3e382d1-b979-4000-8000-72ad22e0f1d0",
+    "userPrincipalName": "sara.j@kestrel-fin.example",
+    "licenseDetails": [
+      {
+        "skuId": "639dec6b-bb19-468b-871c-c5c441c4b0cb",
+        "skuPartNumber": "Microsoft_365_Copilot"
+      }
+    ]
+  },
+  {
+    "userId": "25069de5-62d4-4000-8000-836913c6d9a5",
+    "userPrincipalName": "vikram.r@kestrel-fin.example",
+    "licenseDetails": [
+      {
+        "skuId": "639dec6b-bb19-468b-871c-c5c441c4b0cb",
+        "skuPartNumber": "Microsoft_365_Copilot"
+      }
+    ]
+  },
+  {
+    "userId": "f888674c-febe-4000-8000-4a6c783c6cb6",
+    "userPrincipalName": "raj.s@kestrel-fin.example",
+    "licenseDetails": [
+      {
+        "skuId": "639dec6b-bb19-468b-871c-c5c441c4b0cb",
+        "skuPartNumber": "Microsoft_365_Copilot"
+      }
+    ]
+  },
+  {
+    "userId": "069dd884-75dc-4000-8000-577f93d71757",
+    "userPrincipalName": "li.w@kestrel-fin.example",
+    "licenseDetails": [
+      {
+        "skuId": "639dec6b-bb19-468b-871c-c5c441c4b0cb",
+        "skuPartNumber": "Microsoft_365_Copilot"
+      }
+    ]
+  },
+  {
+    "userId": "1ef938da-3a87-4000-8000-bbfde3ef5b5a",
+    "userPrincipalName": "asha.k@kestrel-fin.example",
+    "licenseDetails": [
+      {
+        "skuId": "639dec6b-bb19-468b-871c-c5c441c4b0cb",
+        "skuPartNumber": "Microsoft_365_Copilot"
+      }
+    ]
+  }
+]

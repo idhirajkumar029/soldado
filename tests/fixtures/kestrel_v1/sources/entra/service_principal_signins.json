@@ -1,0 +1,13 @@
+{
+  "value": [
+    {
+      "createdDateTime": "2026-12-09T10:05:00Z",
+      "servicePrincipalName": "MeetMinutes AI Notetaker",
+      "appId": "b3bdfaa5-a600-4000-8000-273ecb3c1b90",
+      "ipAddress": "203.0.113.77",
+      "location": "Unknown, NL",
+      "riskLevelDuringSignIn": "medium",
+      "conditionalAccessStatus": "notApplied"
+    }
+  ]
+}
