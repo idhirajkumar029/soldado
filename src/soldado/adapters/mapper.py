@@ -16,7 +16,11 @@ Mapping file shape::
             id: [id]                    # source fields that make the event id unique
             ts: createdDateTime         # time field; `null` = the export's as-of time
             each: owners                # optional: one event per element of this list
+                                        # (a list of paths goes down one list per path:
+                                        # each: [resourceSpans, scopeSpans, spans])
             each_when: {skuPartNumber: X}   # optional: only elements with these values
+            each_if: name               # optional: a named transform; keep elements it
+                                        # returns true for
             when: {type: api_key.created}   # optional: only records with these values
                                             # (a list means "any of these")
             set: {entity_type: account}     # constant contract fields
@@ -25,9 +29,10 @@ Mapping file shape::
               attrs.upn: userPrincipalName
 
 Paths are dotted (`actor.session.user.email`); a key that itself contains dots
-(`service_account.created`) is matched whole. Inside `each`, `^name` reads the parent record
-and `$key` the dict key the record was listed under. A mapped field that is missing is left out;
-the contract then rejects the event if that field was required, with the reason.
+(`service_account.created`) is matched whole. Inside `each`, `^name` reads the parent record,
+`^^name` its parent, and so on up; `$key` is the dict key the record was listed under. A
+mapped field that is missing is left out; the contract then rejects the event if that field
+was required, with the reason.
 
 Files are JSON, JSON Lines (`.jsonl`) or CSV with a header row (`.csv`, every value a string).
 """
@@ -49,6 +54,11 @@ from soldado.contract import iso_z, parse_ts, validate
 
 CONTRACT_VERSION = "0.2"
 MISSING = object()
+
+
+class Ancestors(tuple):
+    """The records above the one being mapped, nearest first (`^` is the first, `^^` the
+    second). A plain record passed as `parent` stands for a chain of one."""
 
 
 # --------------------------------------------------------------------------- transforms
@@ -191,7 +201,10 @@ def get(record: Any, path: str, parent: Any = None, key: str | None = None) -> A
     if path == "$key":
         return key if key is not None else MISSING
     if path.startswith("^"):
-        return get(parent, path[1:]) if parent is not None else MISSING
+        ups = len(path) - len(path.lstrip("^"))
+        chain = parent if isinstance(parent, Ancestors) else (
+            Ancestors((parent,)) if parent is not None else Ancestors())
+        return get(chain[ups - 1], path[ups:] or ".") if ups <= len(chain) else MISSING
     if path == ".":
         return record
     current = record
@@ -328,22 +341,38 @@ class Mapping:
                 continue
             used = True
             if "each" in espec:
-                items = get(record, espec["each"], None, key)
-                if not isinstance(items, list):
-                    if espec.get("each_optional"):
-                        continue
-                    result.rejects.append(SourceReject(
-                        result.source, fname, index, f"'{espec['each']}' is not a list"))
-                    continue
+                paths = espec["each"] if isinstance(espec["each"], list) else [espec["each"]]
                 each_when = espec.get("each_when") or {}
-                for n, item in enumerate(items, start=1):
-                    if not _matches(item, each_when):
+                each_if = transform(espec["each_if"]) if espec.get("each_if") else None
+                count = 0
+                for item, above in self._descend(result, fname, index, record, key, paths,
+                                                 Ancestors((record,)),
+                                                 bool(espec.get("each_optional"))):
+                    count += 1  # numbers every element, kept or not, so ids stay stable
+                    if not _matches(item, each_when) or (each_if and not each_if(item)):
                         continue
-                    self._emit(result, fname, index, item, record, key, espec, n)
+                    self._emit(result, fname, index, item, above, key, espec, count)
             else:
                 self._emit(result, fname, index, record, None, key, espec, None)
         if not used:
             result.ignored += 1
+
+    def _descend(self, result: AdapterResult, fname: str, index: int, record: Any,
+                 key: str | None, paths: list[str], above: Ancestors, optional: bool):
+        """Every element at the end of `paths` (one list per path), each with the records
+        above it, nearest first."""
+        items = get(record, paths[0], None, key)
+        if not isinstance(items, list):
+            if not optional:
+                result.rejects.append(SourceReject(
+                    result.source, fname, index, f"'{paths[0]}' is not a list"))
+            return
+        for item in items:
+            if len(paths) == 1:
+                yield item, above
+            elif isinstance(item, dict):
+                yield from self._descend(result, fname, index, item, key, paths[1:],
+                                         Ancestors((item,) + tuple(above)), optional)
 
     def _emit(self, result: AdapterResult, fname: str, index: int, record: Any, parent: Any,
               key: str | None, espec: dict[str, Any], n: int | None) -> None:

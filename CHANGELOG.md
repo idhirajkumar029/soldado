@@ -2,6 +2,14 @@
 
 All notable changes are recorded here. Version numbers follow PEP 440.
 
+## Unreleased
+
+### Added
+
+- Mapping files: `each` may be a list of paths, going down one list per path; `^^name` reads
+  the parent's parent (any number of `^`); `each_if` keeps the elements a named transform
+  accepts. Existing mappings are unchanged.
+
 ## 0.5.0a1
 
 First public release, under the Apache License 2.0.

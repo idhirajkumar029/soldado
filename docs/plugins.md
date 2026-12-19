@@ -99,6 +99,11 @@ files:
 ```
 
 A transform takes one value and returns the new value, or `None` to leave the field out.
+
+For nested exports, `each` may list one path per level (`each: [resourceSpans, scopeSpans,
+spans]`), `^name` reads the record one level up and `^^name` two levels up, and `each_if:
+<transform>` keeps only the elements that named transform returns true for. The header of
+`src/soldado/adapters/mapper.py` describes every mapping key.
 Adapters are read-only. They read export files from disk and never call a network API.
 
 ### Starter config
