@@ -19,7 +19,7 @@ ptyprocess==0.7.0
 pure_eval==0.2.4
 Pygments==2.21.0
 pyvis==0.3.2
-PyYAML==6.0.4
+PyYAML==6.0.5
 stack-data==0.6.3
 traitlets==5.16.1
 wcwidth==0.9.5
